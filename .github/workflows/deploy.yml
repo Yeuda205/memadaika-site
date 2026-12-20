@@ -18,31 +18,14 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Mirror live site
+      - name: Download site v47
         run: |
-          mkdir -p /tmp/site/dist
-          cd /tmp/site/dist
-          curl -sk --resolve memadaika.co.il:443:162.159.143.30 https://memadaika.co.il/catalog.json -o catalog.json
-          python3 - <<'PY'
-          import json, re, subprocess, os
-          def get(path):
-              os.makedirs(os.path.dirname(path.lstrip('/')) or '.', exist_ok=True)
-              subprocess.run(['curl','-sk','--resolve','memadaika.co.il:443:162.159.143.30','https://memadaika.co.il'+path,'-o',path.lstrip('/')],check=False)
-          for p in ['/index.html','/app.js','/catalog-model.js','/styles.css','/sets.css','/netilah.css','/brand.css','/shopping.css','/order-terms.css','/housewarming.css','/housewarming.html','/housewarming.js','/netala-guide.html','/order-terms.html','/robots.txt','/sitemap.xml','/favicon.svg','/favicon.png','/favicon.ico','/favicon-32.png','/apple-touch-icon.png','/assets/fonts.css']:
-              get(p)
-          urls=set()
-          cat=open('catalog.json').read()
-          urls|=set(re.findall(r'"(/assets/[^"]+)"',cat))
-          for f in ['index.html','housewarming.html','netala-guide.html','order-terms.html','app.js','styles.css','sets.css','shopping.css','assets/fonts.css']:
-              if os.path.exists(f):
-                  urls|=set(re.findall(r'(/assets/[^"\' )]+)',open(f,errors='ignore').read()))
-          for u in sorted(urls):
-              get(u.split('?')[0])
-          print('assets',len(urls))
-          PY
-          echo "memadaika.co.il" > CNAME
-          ls | head
-          grep -o '"priceIls": [0-9]*' catalog.json | head
+          mkdir -p /tmp/site
+          curl -L -o /tmp/v47.zip "https://drive.usercontent.google.com/download?id=1NEYmDqXO0fB8-fIlBCQN_T47Xbk1U3GK&export=download&confirm=t"
+          unzip -q /tmp/v47.zip -d /tmp/site-extract
+          cp -r /tmp/site-extract/Memadaika-v47/dist /tmp/site/dist
+          echo "memadaika.co.il" > /tmp/site/dist/CNAME
+          ls /tmp/site/dist | head
       - name: Apply local overrides
         run: cp -v overrides/index.html overrides/app.js overrides/shopping.css /tmp/site/dist/
       - uses: actions/configure-pages@v5
