@@ -1,0 +1,3334 @@
+[
+  {
+    "id": "SET_NEW_HOME",
+    "name": "מארז לחנוכת בית",
+    "fullName": "מארז לחנוכת בית · נטלה וקופת צדקה",
+    "category": "set",
+    "style": "נטלת גלים וקופת צדקה מחורצת",
+    "description": "שני פריטים לבית החדש, בצבע תואם: נטלת גלים עם ברכת על נטילת ידיים וקופת צדקה מחורצת. אפשר לבקש הקדשה קצרה על הקופה, למשל שם המשפחה.",
+    "components": [
+      {
+        "id": "NW_BLESSING",
+        "quantity": 1
+      },
+      {
+        "id": "018",
+        "quantity": 1
+      }
+    ],
+    "included": [
+      "נטלת גלים עם הכיתוב על נטילת ידיים",
+      "קופת צדקה מחורצת עם מכסה בהברגה"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/NW_BLESSING_R2-gray-480.webp",
+        "large": "/assets/NW_BLESSING_R2-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/NW_BLESSING_R2-white-480.webp",
+        "large": "/assets/NW_BLESSING_R2-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/NW_BLESSING_R2-black-480.webp",
+        "large": "/assets/NW_BLESSING_R2-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/NW_BLESSING_R2-cream-480.webp",
+        "large": "/assets/NW_BLESSING_R2-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-SET_NEW_HOME-480.webp",
+        "large": "/assets/marble/white-SET_NEW_HOME-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-SET_NEW_HOME-480.webp",
+        "large": "/assets/marble/granite-SET_NEW_HOME-1200.webp"
+      }
+    },
+    "views": [
+      {
+        "id": "netala",
+        "label": "הנטלה",
+        "images": {
+          "gray": {
+            "small": "/assets/NW_BLESSING_R2-gray-480.webp",
+            "large": "/assets/NW_BLESSING_R2-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/NW_BLESSING_R2-white-480.webp",
+            "large": "/assets/NW_BLESSING_R2-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/NW_BLESSING_R2-black-480.webp",
+            "large": "/assets/NW_BLESSING_R2-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/NW_BLESSING_R2-cream-480.webp",
+            "large": "/assets/NW_BLESSING_R2-cream-1200.webp"
+          },
+          "marble-white": {
+            "small": "/assets/marble/white-NW_BLESSING-480.webp",
+            "large": "/assets/marble/white-NW_BLESSING-1200.webp"
+          },
+          "marble-granite": {
+            "small": "/assets/marble/granite-NW_BLESSING-480.webp",
+            "large": "/assets/marble/granite-NW_BLESSING-1200.webp"
+          }
+        }
+      },
+      {
+        "id": "charity",
+        "label": "קופת הצדקה",
+        "images": {
+          "gray": {
+            "small": "/assets/018-gray-480.webp",
+            "large": "/assets/018-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/018-white-480.webp",
+            "large": "/assets/018-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/018-black-480.webp",
+            "large": "/assets/018-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/018-cream-480.webp",
+            "large": "/assets/018-cream-1200.webp"
+          },
+          "marble-white": {
+            "small": "/assets/marble/white-018-480.webp",
+            "large": "/assets/marble/white-018-1200.webp"
+          },
+          "marble-granite": {
+            "small": "/assets/marble/granite-018-480.webp",
+            "large": "/assets/marble/granite-018-1200.webp"
+          }
+        }
+      }
+    ],
+    "coverColor": "cream",
+    "occasion": [
+      "housewarming",
+      "gift"
+    ],
+    "pieceCount": 2,
+    "published": true,
+    "price": null,
+    "candleNote": false,
+    "isNew": true,
+    "dimensions": "נטלה: קוטר כ־130 מ״מ וגובה כ־114 מ״מ · קופה: קוטר 80 מ״מ וגובה 90 מ״מ",
+    "keywords": [
+      "חנוכת בית",
+      "מתנה לבית",
+      "מתנה אישית",
+      "הקדשה"
+    ]
+  },
+  {
+    "id": "SET_RACHEL_CLASSIC",
+    "name": "אור של רחל",
+    "fullName": "סט אור של רחל — רחל אימנו",
+    "style": "רחל אימנו · קלאסי",
+    "tagline": "פינה של תפילה וכוונה",
+    "description": "סט רחל אימנו בקווים מעוגלים: קופת צדקה ומתקן נר בעיטור תואם, לוח סגולת רחל אימנו עם מקום לבקשה אישית, מעמד ומגש אליפטי.",
+    "occasion": [
+      "rachel",
+      "gift"
+    ],
+    "coverColor": "cream",
+    "featured": true,
+    "components": [
+      {
+        "id": "002",
+        "quantity": 1
+      },
+      {
+        "id": "011",
+        "quantity": 1
+      },
+      {
+        "id": "005",
+        "quantity": 1
+      },
+      {
+        "id": "006",
+        "quantity": 1
+      }
+    ],
+    "included": [
+      "קופת צדקה רחל אימנו עם מכסה בהברגה",
+      "מתקן נר רחל אימנו אחד",
+      "לוח סגולת רחל אימנו",
+      "מעמד נפרד ללוח",
+      "מגש אליפטי חלק"
+    ],
+    "category": "set",
+    "images": {
+      "gray": {
+        "small": "/assets/SET_RACHEL_CLASSIC-gray-480.webp",
+        "large": "/assets/SET_RACHEL_CLASSIC-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/SET_RACHEL_CLASSIC-white-480.webp",
+        "large": "/assets/SET_RACHEL_CLASSIC-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/SET_RACHEL_CLASSIC-black-480.webp",
+        "large": "/assets/SET_RACHEL_CLASSIC-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/SET_RACHEL_CLASSIC-cream-480.webp",
+        "large": "/assets/SET_RACHEL_CLASSIC-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-SET_RACHEL_CLASSIC-480.webp",
+        "large": "/assets/marble/white-SET_RACHEL_CLASSIC-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-SET_RACHEL_CLASSIC-480.webp",
+        "large": "/assets/marble/granite-SET_RACHEL_CLASSIC-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "isNew": true,
+    "featuredOrder": 3,
+    "dimensions": "מגש 250 × 205 מ״מ · לוח A5 · קופה בגובה 90 מ״מ · מתקן נר בגובה 65 מ״מ",
+    "pieceCount": 5
+  },
+  {
+    "id": "SET_SHABBAT_LIGHT",
+    "name": "שבת שלום",
+    "fullName": "סט שבת שלום — סדר הדלקת נרות שבת",
+    "style": "שבת ושלום · כיתוב גדול ושקוע",
+    "tagline": "לקבל את השבת יחד",
+    "description": "זוג מתקני נר עם כיתוב גדול ושקוע: שבת מימין ושלום משמאל, מול לוח סדר הדלקת נרות שבת. כולל מעמד נפרד ללוח ומגש אליפטי.",
+    "occasion": [
+      "shabbat",
+      "gift"
+    ],
+    "coverColor": "white",
+    "featured": true,
+    "components": [
+      {
+        "id": "024",
+        "quantity": 1
+      },
+      {
+        "id": "025",
+        "quantity": 1
+      },
+      {
+        "id": "017",
+        "quantity": 1
+      },
+      {
+        "id": "006",
+        "quantity": 1
+      }
+    ],
+    "included": [
+      "מתקן נר עם הכיתוב שבת",
+      "מתקן נר עם הכיתוב שלום",
+      "לוח סדר הדלקת נרות שבת",
+      "מעמד נפרד ללוח",
+      "מגש אליפטי חלק"
+    ],
+    "category": "set",
+    "images": {
+      "gray": {
+        "small": "/assets/SET_SHABBAT_LIGHT-gray-480.webp",
+        "large": "/assets/SET_SHABBAT_LIGHT-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/SET_SHABBAT_LIGHT-white-480.webp",
+        "large": "/assets/SET_SHABBAT_LIGHT-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/SET_SHABBAT_LIGHT-black-480.webp",
+        "large": "/assets/SET_SHABBAT_LIGHT-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/SET_SHABBAT_LIGHT-cream-480.webp",
+        "large": "/assets/SET_SHABBAT_LIGHT-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-SET_SHABBAT_LIGHT-480.webp",
+        "large": "/assets/marble/white-SET_SHABBAT_LIGHT-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-SET_SHABBAT_LIGHT-480.webp",
+        "large": "/assets/marble/granite-SET_SHABBAT_LIGHT-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "isNew": true,
+    "featuredOrder": 0,
+    "dimensions": "מגש 250 × 205 מ״מ · לוח A5 · מתקן נר בגובה 65 מ״מ",
+    "pieceCount": 5
+  },
+  {
+    "id": "SET_ESHET_CHAYIL",
+    "name": "אשת חיל",
+    "fullName": "סט אשת חיל — מתנה של הערכה",
+    "style": "קופה מחורצת · לוח אשת חיל",
+    "tagline": "מתנה שאומרת תודה, כל יום",
+    "description": "לוח אשת חיל במרכז, קופת צדקה עם חריצים אנכיים ומתקן נר עם הכיתוב שלום. שילוב של מילים משמעותיות ומרקם, על מגש אליפטי תואם.",
+    "occasion": [
+      "appreciation",
+      "gift"
+    ],
+    "coverColor": "gray",
+    "featured": true,
+    "components": [
+      {
+        "id": "018",
+        "quantity": 1
+      },
+      {
+        "id": "025",
+        "quantity": 1
+      },
+      {
+        "id": "015",
+        "quantity": 1
+      },
+      {
+        "id": "006",
+        "quantity": 1
+      }
+    ],
+    "included": [
+      "קופת צדקה מחורצת עם מכסה בהברגה",
+      "מתקן נר עם הכיתוב שלום",
+      "לוח אשת חיל ללא ניקוד",
+      "מעמד נפרד ללוח",
+      "מגש אליפטי חלק"
+    ],
+    "category": "set",
+    "images": {
+      "gray": {
+        "small": "/assets/SET_ESHET_CHAYIL-gray-480.webp",
+        "large": "/assets/SET_ESHET_CHAYIL-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/SET_ESHET_CHAYIL-white-480.webp",
+        "large": "/assets/SET_ESHET_CHAYIL-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/SET_ESHET_CHAYIL-black-480.webp",
+        "large": "/assets/SET_ESHET_CHAYIL-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/SET_ESHET_CHAYIL-cream-480.webp",
+        "large": "/assets/SET_ESHET_CHAYIL-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-SET_ESHET_CHAYIL-480.webp",
+        "large": "/assets/marble/white-SET_ESHET_CHAYIL-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-SET_ESHET_CHAYIL-480.webp",
+        "large": "/assets/marble/granite-SET_ESHET_CHAYIL-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "isNew": true,
+    "featuredOrder": 1,
+    "dimensions": "מגש 250 × 205 מ״מ · לוח A5 · קופה בגובה 90 מ״מ · מתקן נר בגובה 65 מ״מ",
+    "pieceCount": 5
+  },
+  {
+    "id": "SET_TODA",
+    "name": "שבת של תודה",
+    "fullName": "סט שבת של תודה — מזמור לתודה ונרות שבת ושלום",
+    "style": "מזמור לתודה · שבת ושלום",
+    "tagline": "לתת מקום למה שטוב",
+    "description": "לוח מזמור לתודה לצד זוג מתקני נר עם המילים שבת ושלום בכיתוב גדול ושקוע. סט לשבת שנותן מקום למילים, להודיה ולמתנה של תודה.",
+    "occasion": [
+      "gratitude",
+      "appreciation",
+      "gift"
+    ],
+    "coverColor": "black",
+    "featured": true,
+    "components": [
+      {
+        "id": "024",
+        "quantity": 1
+      },
+      {
+        "id": "025",
+        "quantity": 1
+      },
+      {
+        "id": "016",
+        "quantity": 1
+      },
+      {
+        "id": "006",
+        "quantity": 1
+      }
+    ],
+    "included": [
+      "מתקן נר עם הכיתוב שבת",
+      "מתקן נר עם הכיתוב שלום",
+      "לוח מזמור לתודה ללא ניקוד",
+      "מעמד נפרד ללוח",
+      "מגש אליפטי חלק"
+    ],
+    "category": "set",
+    "images": {
+      "gray": {
+        "small": "/assets/SET_TODA-gray-480.webp",
+        "large": "/assets/SET_TODA-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/SET_TODA-white-480.webp",
+        "large": "/assets/SET_TODA-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/SET_TODA-black-480.webp",
+        "large": "/assets/SET_TODA-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/SET_TODA-cream-480.webp",
+        "large": "/assets/SET_TODA-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-SET_TODA-480.webp",
+        "large": "/assets/marble/white-SET_TODA-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-SET_TODA-480.webp",
+        "large": "/assets/marble/granite-SET_TODA-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "isNew": true,
+    "featuredOrder": 2,
+    "dimensions": "מגש 250 × 205 מ״מ · לוח A5 · מתקן נר בגובה 65 מ״מ",
+    "pieceCount": 5
+  },
+  {
+    "id": "SET_YORAM_TODA",
+    "name": "אור וברכה",
+    "fullName": "סט אור וברכה — הרב יורם אברגל",
+    "style": "הרב יורם אברגל · מזמור לתודה",
+    "tagline": "מסורת שפוגשת עיצוב",
+    "description": "קופת צדקה ומתקן נר עם דיוקן הרב יורם אברגל, לצד לוח מזמור לתודה עם מעמד. ארבעת הדגמים מסודרים יחד על מגש אליפטי חלק.",
+    "occasion": [
+      "heritage",
+      "gratitude",
+      "gift"
+    ],
+    "coverColor": "gray",
+    "featured": false,
+    "components": [
+      {
+        "id": "007",
+        "quantity": 1
+      },
+      {
+        "id": "009",
+        "quantity": 1
+      },
+      {
+        "id": "016",
+        "quantity": 1
+      },
+      {
+        "id": "006",
+        "quantity": 1
+      }
+    ],
+    "included": [
+      "קופת צדקה הרב יורם אברגל עם מכסה בהברגה",
+      "מתקן נר הרב יורם אברגל אחד",
+      "לוח מזמור לתודה ללא ניקוד",
+      "מעמד נפרד ללוח",
+      "מגש אליפטי חלק"
+    ],
+    "category": "set",
+    "images": {
+      "gray": {
+        "small": "/assets/SET_YORAM_TODA-gray-480.webp",
+        "large": "/assets/SET_YORAM_TODA-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/SET_YORAM_TODA-white-480.webp",
+        "large": "/assets/SET_YORAM_TODA-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/SET_YORAM_TODA-black-480.webp",
+        "large": "/assets/SET_YORAM_TODA-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/SET_YORAM_TODA-cream-480.webp",
+        "large": "/assets/SET_YORAM_TODA-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-SET_YORAM_TODA-480.webp",
+        "large": "/assets/marble/white-SET_YORAM_TODA-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-SET_YORAM_TODA-480.webp",
+        "large": "/assets/marble/granite-SET_YORAM_TODA-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "isNew": true,
+    "featuredOrder": 10,
+    "dimensions": "מגש 250 × 205 מ״מ · לוח A5 · קופה בגובה 90 מ״מ · מתקן נר בגובה 65 מ״מ",
+    "pieceCount": 5
+  },
+  {
+    "id": "SET_BABA_TODA",
+    "name": "מסורת של ברכה",
+    "fullName": "סט מסורת של ברכה — בבא סאלי",
+    "style": "בבא סאלי · מזמור לתודה",
+    "tagline": "מחווה עם שורשים",
+    "description": "קופת צדקה ומתקן נר עם דיוקן בבא סאלי, בשילוב לוח מזמור לתודה. המעמד והמגש יוצרים יחד סט מסודר להענקה או לתצוגה בבית.",
+    "occasion": [
+      "heritage",
+      "gratitude",
+      "gift"
+    ],
+    "coverColor": "cream",
+    "featured": false,
+    "components": [
+      {
+        "id": "008",
+        "quantity": 1
+      },
+      {
+        "id": "010",
+        "quantity": 1
+      },
+      {
+        "id": "016",
+        "quantity": 1
+      },
+      {
+        "id": "006",
+        "quantity": 1
+      }
+    ],
+    "included": [
+      "קופת צדקה בבא סאלי עם מכסה בהברגה",
+      "מתקן נר בבא סאלי אחד",
+      "לוח מזמור לתודה ללא ניקוד",
+      "מעמד נפרד ללוח",
+      "מגש אליפטי חלק"
+    ],
+    "category": "set",
+    "images": {
+      "gray": {
+        "small": "/assets/SET_BABA_TODA-gray-480.webp",
+        "large": "/assets/SET_BABA_TODA-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/SET_BABA_TODA-white-480.webp",
+        "large": "/assets/SET_BABA_TODA-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/SET_BABA_TODA-black-480.webp",
+        "large": "/assets/SET_BABA_TODA-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/SET_BABA_TODA-cream-480.webp",
+        "large": "/assets/SET_BABA_TODA-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-SET_BABA_TODA-480.webp",
+        "large": "/assets/marble/white-SET_BABA_TODA-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-SET_BABA_TODA-480.webp",
+        "large": "/assets/marble/granite-SET_BABA_TODA-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "isNew": true,
+    "featuredOrder": 10,
+    "dimensions": "מגש 250 × 205 מ״מ · לוח A5 · קופה בגובה 90 מ״מ · מתקן נר בגובה 65 מ״מ",
+    "pieceCount": 5
+  },
+  {
+    "id": "SET_GEO_RACHEL",
+    "name": "סט רחל אימנו",
+    "fullName": "סט רחל אימנו — פאות גיאומטריות",
+    "category": "set",
+    "style": "פאות גיאומטריות",
+    "description": "חמישה פריטים בשפה עיצובית אחת: לוח סגולת רחל אימנו מאחור, קופת צדקה משמאל, מתקן נר מימין, מעמד ומגש אליפטי.",
+    "dimensions": "מגש 250 × 205 מ״מ · לוח A5 · קופה בגובה 90 מ״מ · מתקן נר בגובה 65 מ״מ",
+    "included": [
+      "קופת צדקה עם מכסה בהברגה",
+      "מתקן נר אחד",
+      "לוח סגולת רחל אימנו",
+      "מעמד נפרד ללוח",
+      "מגש אליפטי"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/SET_GEO_RACHEL-gray-480.webp",
+        "large": "/assets/SET_GEO_RACHEL-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/SET_GEO_RACHEL-white-480.webp",
+        "large": "/assets/SET_GEO_RACHEL-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/SET_GEO_RACHEL-black-480.webp",
+        "large": "/assets/SET_GEO_RACHEL-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/SET_GEO_RACHEL-cream-480.webp",
+        "large": "/assets/SET_GEO_RACHEL-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-SET_GEO_RACHEL-480.webp",
+        "large": "/assets/marble/white-SET_GEO_RACHEL-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-SET_GEO_RACHEL-480.webp",
+        "large": "/assets/marble/granite-SET_GEO_RACHEL-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "components": [
+      {
+        "id": "019",
+        "quantity": 1
+      },
+      {
+        "id": "020",
+        "quantity": 1
+      },
+      {
+        "id": "021",
+        "quantity": 1
+      },
+      {
+        "id": "022",
+        "quantity": 1
+      }
+    ],
+    "baseOnly": false,
+    "coverColor": "gray",
+    "occasion": [
+      "gift",
+      "rachel"
+    ],
+    "pieceCount": 5
+  },
+  {
+    "id": "SET_FLAME",
+    "name": "סט האש שלי",
+    "fullName": "סט האש שלי",
+    "category": "set",
+    "style": "קלאסי · עם לוח רחל אימנו",
+    "description": "סט המשלב קופת צדקה ומתקן נר בעיטור האש שלי, לוח סגולת רחל אימנו עם מעמד ומגש אליפטי חלק.",
+    "dimensions": "מגש 250 × 205 מ״מ · לוח A5 · קופה בגובה 90 מ״מ · מתקן נר בגובה 65 מ״מ",
+    "included": [
+      "קופת צדקה עם מכסה בהברגה",
+      "מתקן נר אחד",
+      "לוח סגולת רחל אימנו",
+      "מעמד נפרד ללוח",
+      "מגש אליפטי"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/SET_FLAME-gray-480.webp",
+        "large": "/assets/SET_FLAME-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/SET_FLAME-white-480.webp",
+        "large": "/assets/SET_FLAME-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/SET_FLAME-black-480.webp",
+        "large": "/assets/SET_FLAME-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/SET_FLAME-cream-480.webp",
+        "large": "/assets/SET_FLAME-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-SET_FLAME-480.webp",
+        "large": "/assets/marble/white-SET_FLAME-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-SET_FLAME-480.webp",
+        "large": "/assets/marble/granite-SET_FLAME-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "components": [
+      {
+        "id": "003",
+        "quantity": 1
+      },
+      {
+        "id": "014",
+        "quantity": 1
+      },
+      {
+        "id": "005",
+        "quantity": 1
+      },
+      {
+        "id": "006",
+        "quantity": 1
+      }
+    ],
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift"
+    ],
+    "pieceCount": 5
+  },
+  {
+    "id": "SET_RIBBED_SHABBAT",
+    "name": "שבת שלום — הסדרה המחורצת",
+    "fullName": "סט שבת שלום מחורץ עם קופת צדקה",
+    "category": "set",
+    "style": "מחורץ",
+    "description": "קופת צדקה מחורצת עם שני מתקני נר מחורצים, שבת ושלום, לוח סדר הדלקת נרות שבת מחורץ, מעמד נפרד ומגש אליפטי מחורץ.",
+    "components": [
+      {
+        "id": "018",
+        "quantity": 1
+      },
+      {
+        "id": "030",
+        "quantity": 1
+      },
+      {
+        "id": "031",
+        "quantity": 1
+      },
+      {
+        "id": "032",
+        "quantity": 1
+      },
+      {
+        "id": "033",
+        "quantity": 1
+      }
+    ],
+    "included": [
+      "קופת צדקה מחורצת עם מכסה",
+      "נר שבת מחורץ",
+      "נר שלום מחורץ",
+      "לוח סדר הדלקת נרות שבת עם מעמד נפרד",
+      "מגש אליפטי מחורץ"
+    ],
+    "images": {
+      "cream": {
+        "small": "/assets/SET_RIBBED_SHABBAT_R2-cream-480.webp",
+        "large": "/assets/SET_RIBBED_SHABBAT_R2-cream-1200.webp"
+      },
+      "white": {
+        "small": "/assets/SET_RIBBED_SHABBAT_R2-white-480.webp",
+        "large": "/assets/SET_RIBBED_SHABBAT_R2-white-1200.webp"
+      },
+      "gray": {
+        "small": "/assets/SET_RIBBED_SHABBAT_R2-gray-480.webp",
+        "large": "/assets/SET_RIBBED_SHABBAT_R2-gray-1200.webp"
+      },
+      "black": {
+        "small": "/assets/SET_RIBBED_SHABBAT_R2-black-480.webp",
+        "large": "/assets/SET_RIBBED_SHABBAT_R2-black-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-SET_RIBBED_SHABBAT-480.webp",
+        "large": "/assets/marble/white-SET_RIBBED_SHABBAT-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-SET_RIBBED_SHABBAT-480.webp",
+        "large": "/assets/marble/granite-SET_RIBBED_SHABBAT-1200.webp"
+      }
+    },
+    "coverColor": "cream",
+    "occasion": [
+      "shabbat",
+      "gift"
+    ],
+    "pieceCount": 6,
+    "published": true,
+    "price": null,
+    "candleNote": true,
+    "tagline": "מקבלים את השבת בקווים מחורצים",
+    "isNew": true,
+    "dimensions": "מגש 250 × 205 מ״מ · לוח A5 · קופה בגובה 90 מ״מ · שני מתקני נר בגובה 65 מ״מ"
+  },
+  {
+    "id": "SET_ORGANIC_SHABBAT",
+    "name": "לקראת שבת — אבן וזרימה",
+    "fullName": "לקראת שבת — אבן וזרימה",
+    "category": "set",
+    "style": "מתאר חופשי וקווים רכים",
+    "description": "סט קומפקטי לקבלת שבת: שני בתי נר נמוכים עם המילים שבת ושלום, לוח ברכת הדלקת נרות נשלף ומגש עם תושבת משולבת. הכיתוב לקראת שבת לכו ונלכה מקיף את חזית המגש בקשת.",
+    "dimensions": "מגש בקוטר 210 מ״מ · לוח 155×205 מ״מ · בתי נר בגובה 36 מ״מ",
+    "included": [
+      "מגש עם תושבת משולבת ללוח הברכה",
+      "לוח ברכת הדלקת נרות שבת נשלף",
+      "בית נר שבת נמוך",
+      "בית נר שלום נמוך"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/SET_ORGANIC_SHABBAT-gray-480.webp",
+        "large": "/assets/SET_ORGANIC_SHABBAT-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/SET_ORGANIC_SHABBAT-white-480.webp",
+        "large": "/assets/SET_ORGANIC_SHABBAT-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/SET_ORGANIC_SHABBAT-black-480.webp",
+        "large": "/assets/SET_ORGANIC_SHABBAT-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/SET_ORGANIC_SHABBAT-cream-480.webp",
+        "large": "/assets/SET_ORGANIC_SHABBAT-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-SET_ORGANIC_SHABBAT-480.webp",
+        "large": "/assets/marble/white-SET_ORGANIC_SHABBAT-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-SET_ORGANIC_SHABBAT-480.webp",
+        "large": "/assets/marble/granite-SET_ORGANIC_SHABBAT-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "isNew": true,
+    "coverColor": "marble-white",
+    "occasion": [
+      "shabbat",
+      "gift"
+    ],
+    "candleNote": true,
+    "pieceCount": 4,
+    "components": [
+      {
+        "id": "034",
+        "quantity": 1
+      },
+      {
+        "id": "035",
+        "quantity": 1
+      },
+      {
+        "id": "036",
+        "quantity": 1
+      },
+      {
+        "id": "037",
+        "quantity": 1
+      }
+    ],
+    "tagline": "מקבלים את השבת בקווים רכים"
+  },
+  {
+    "id": "034",
+    "name": "מגש לקראת שבת — תושבת משולבת",
+    "fullName": "מגש לקראת שבת — תושבת משולבת",
+    "category": "tray",
+    "style": "מגש עגול וקווים זורמים",
+    "description": "מגש עגול עם קצוות מעוגלים, חריצי זרימה עדינים והכיתוב לקראת שבת לכו ונלכה שקוע לאורך הקשת הקדמית. תושבת לוח הברכה היא חלק מהמגש ומתאימה ללוח אבן וזרימה הנשלף.",
+    "dimensions": "קוטר 210 מ״מ · משטח 8 מ״מ · גובה כולל עד 26 מ״מ",
+    "included": [
+      "מגש עגול עם תושבת משולבת ללוח הברכה"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/034-gray-480.webp",
+        "large": "/assets/034-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/034-white-480.webp",
+        "large": "/assets/034-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/034-black-480.webp",
+        "large": "/assets/034-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/034-cream-480.webp",
+        "large": "/assets/034-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-034-480.webp",
+        "large": "/assets/marble/white-034-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-034-480.webp",
+        "large": "/assets/marble/granite-034-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "isNew": true,
+    "coverColor": "marble-white",
+    "occasion": [
+      "shabbat",
+      "gift"
+    ],
+    "candleNote": false,
+    "integralStand": true,
+    "printPieceCount": 1
+  },
+  {
+    "id": "035",
+    "name": "ברכת הדלקת נרות — אבן וזרימה",
+    "fullName": "ברכת הדלקת נרות — אבן וזרימה",
+    "category": "plaque",
+    "style": "לוח נשלף עם מתאר חופשי",
+    "description": "לוח ברכת הדלקת נרות שבת ללא ניקוד, בפונט פרנק־ריהל, עם חיתוכים רכים וקצוות מעוגלים. הכיתוב שקוע 1.6 מ״מ. הלוח מתאים לתושבת המשולבת במגש לקראת שבת; אינו כולל מעמד נפרד.",
+    "dimensions": "155 × 205 × 6.2 מ״מ · לוח נשלף",
+    "included": [
+      "לוח ברכת הדלקת נרות שבת נשלף"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/035-gray-480.webp",
+        "large": "/assets/035-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/035-white-480.webp",
+        "large": "/assets/035-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/035-black-480.webp",
+        "large": "/assets/035-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/035-cream-480.webp",
+        "large": "/assets/035-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-035-480.webp",
+        "large": "/assets/marble/white-035-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-035-480.webp",
+        "large": "/assets/marble/granite-035-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "isNew": true,
+    "coverColor": "marble-white",
+    "occasion": [
+      "shabbat",
+      "gift"
+    ],
+    "candleNote": false,
+    "includesSeparateStand": false,
+    "printPieceCount": 1
+  },
+  {
+    "id": "036",
+    "name": "נר שבת נמוך — אבן וזרימה",
+    "fullName": "נר שבת נמוך — אבן וזרימה",
+    "category": "candle",
+    "style": "דגם נמוך וחריטה עמוקה",
+    "description": "בית נר נמוך עם הכיתוב שבת גדול ושקוע וחריצי זרימה עדינים סביב הבסיס. מתאים לזכוכית בקוטר 53 מ״מ ובגובה 36 מ״מ, עם בליטה של 3 מ״מ מעל השפה.",
+    "dimensions": "גובה 36 מ״מ · קוטר חוץ 64 מ״מ · פתח 53.4 מ״מ",
+    "included": [
+      "גוף בית הנר עם הכיתוב שבת"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/036-gray-480.webp",
+        "large": "/assets/036-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/036-white-480.webp",
+        "large": "/assets/036-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/036-black-480.webp",
+        "large": "/assets/036-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/036-cream-480.webp",
+        "large": "/assets/036-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-036-480.webp",
+        "large": "/assets/marble/white-036-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-036-480.webp",
+        "large": "/assets/marble/granite-036-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "isNew": true,
+    "coverColor": "marble-white",
+    "occasion": [
+      "shabbat",
+      "gift"
+    ],
+    "candleNote": true,
+    "printPieceCount": 1
+  },
+  {
+    "id": "037",
+    "name": "נר שלום נמוך — אבן וזרימה",
+    "fullName": "נר שלום נמוך — אבן וזרימה",
+    "category": "candle",
+    "style": "דגם נמוך וחריטה עמוקה",
+    "description": "בית נר נמוך עם הכיתוב שלום גדול ושקוע וחריצי זרימה עדינים סביב הבסיס. מתאים לזכוכית בקוטר 53 מ״מ ובגובה 36 מ״מ, עם בליטה של 3 מ״מ מעל השפה.",
+    "dimensions": "גובה 36 מ״מ · קוטר חוץ 64 מ״מ · פתח 53.4 מ״מ",
+    "included": [
+      "גוף בית הנר עם הכיתוב שלום"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/037-gray-480.webp",
+        "large": "/assets/037-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/037-white-480.webp",
+        "large": "/assets/037-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/037-black-480.webp",
+        "large": "/assets/037-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/037-cream-480.webp",
+        "large": "/assets/037-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-037-480.webp",
+        "large": "/assets/marble/white-037-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-037-480.webp",
+        "large": "/assets/marble/granite-037-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "isNew": true,
+    "coverColor": "marble-white",
+    "occasion": [
+      "shabbat",
+      "gift"
+    ],
+    "candleNote": true,
+    "printPieceCount": 1
+  },
+  {
+    "id": "030",
+    "name": "נר שבת מחורץ",
+    "fullName": "נר שבת מחורץ",
+    "category": "candle",
+    "style": "מחורץ · כיתוב עמוק",
+    "description": "מתקן נר מחורץ עם הכיתוב שבת גדול ושקוע עד 1.2 מ״מ, בפונט פרנק־ריהל. מרווח החריצים תואם לקופת הצדקה המחורצת, עם אזור חלק סביב המילה וקצוות חריטה משופעים. פתח בקוטר 53 מ״מ לכוס זכוכית.",
+    "dimensions": "גובה 65 מ״מ · קוטר חוץ 60 מ״מ · פתח 53 מ״מ",
+    "included": [
+      "גוף מתקן הנר המודפס"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/030-gray-480.webp",
+        "large": "/assets/030-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/030-white-480.webp",
+        "large": "/assets/030-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/030-black-480.webp",
+        "large": "/assets/030-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/030-cream-480.webp",
+        "large": "/assets/030-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-030-480.webp",
+        "large": "/assets/marble/white-030-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-030-480.webp",
+        "large": "/assets/marble/granite-030-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "isNew": true,
+    "coverColor": "cream",
+    "baseOnly": false,
+    "occasion": [
+      "gift",
+      "shabbat"
+    ]
+  },
+  {
+    "id": "031",
+    "name": "נר שלום מחורץ",
+    "fullName": "נר שלום מחורץ",
+    "category": "candle",
+    "style": "מחורץ · כיתוב עמוק",
+    "description": "מתקן נר מחורץ עם הכיתוב שלום גדול ושקוע עד 1.2 מ״מ, בפונט פרנק־ריהל. מרווח החריצים תואם לקופת הצדקה המחורצת, עם אזור חלק סביב המילה וקצוות חריטה משופעים. פתח בקוטר 53 מ״מ לכוס זכוכית.",
+    "dimensions": "גובה 65 מ״מ · קוטר חוץ 60 מ״מ · פתח 53 מ״מ",
+    "included": [
+      "גוף מתקן הנר המודפס"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/031-gray-480.webp",
+        "large": "/assets/031-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/031-white-480.webp",
+        "large": "/assets/031-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/031-black-480.webp",
+        "large": "/assets/031-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/031-cream-480.webp",
+        "large": "/assets/031-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-031-480.webp",
+        "large": "/assets/marble/white-031-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-031-480.webp",
+        "large": "/assets/marble/granite-031-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "isNew": true,
+    "coverColor": "gray",
+    "baseOnly": false,
+    "occasion": [
+      "gift",
+      "shabbat",
+      "appreciation"
+    ]
+  },
+  {
+    "id": "032",
+    "name": "סדר הדלקת נרות שבת מחורץ",
+    "fullName": "סדר הדלקת נרות שבת מחורץ",
+    "category": "plaque",
+    "style": "מסגרת מחורצת · כולל מעמד",
+    "description": "לוח A5 עם פינות מעוגלות ומסגרת מחורצת בשלושה קווים, בנוסח סדר הדלקת נרות שבת ללא ניקוד ובפונט פרנק־ריהל המאושר. הכיתוב שקוע 1.2 מ״מ, והלוח כולל מעמד קומפקטי נפרד.",
+    "dimensions": "148 × 210 × 4 מ״מ · מעמד נפרד",
+    "included": [
+      "לוח ברכה",
+      "מעמד נפרד תואם"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/032-gray-480.webp",
+        "large": "/assets/032-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/032-white-480.webp",
+        "large": "/assets/032-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/032-black-480.webp",
+        "large": "/assets/032-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/032-cream-480.webp",
+        "large": "/assets/032-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-032-480.webp",
+        "large": "/assets/marble/white-032-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-032-480.webp",
+        "large": "/assets/marble/granite-032-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "shabbat"
+    ],
+    "isNew": true
+  },
+  {
+    "id": "033",
+    "name": "מגש אליפסה מחורץ",
+    "fullName": "מגש אליפסה מחורץ",
+    "category": "tray",
+    "style": "מחורץ",
+    "description": "מגש אליפטי עם חריצים אנכיים בדופן החיצונית, שפה מעוגלת ופנים חלק. מרווח החריצים תואם לסדרה המחורצת. מתאים לסידור קופת הצדקה, זוג הנרות ולוח הברכה עם המעמד.",
+    "dimensions": "250 × 205 × 25 מ״מ",
+    "included": [
+      "מגש אליפטי מחורץ"
+    ],
+    "images": {
+      "cream": {
+        "small": "/assets/033-cream-480.webp",
+        "large": "/assets/033-cream-1200.webp"
+      },
+      "white": {
+        "small": "/assets/033-white-480.webp",
+        "large": "/assets/033-white-1200.webp"
+      },
+      "gray": {
+        "small": "/assets/033-gray-480.webp",
+        "large": "/assets/033-gray-1200.webp"
+      },
+      "black": {
+        "small": "/assets/033-black-480.webp",
+        "large": "/assets/033-black-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-033-480.webp",
+        "large": "/assets/marble/white-033-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-033-480.webp",
+        "large": "/assets/marble/granite-033-1200.webp"
+      }
+    },
+    "coverColor": "cream",
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "isNew": true,
+    "occasion": [
+      "shabbat",
+      "gift"
+    ]
+  },
+  {
+    "id": "026",
+    "name": "על נטילת ידיים",
+    "fullName": "נטלה — על נטילת ידיים",
+    "style": "כדורית · כיתוב מנוקד",
+    "description": "נטלה בצורת כדור, עם הכיתוב על נטילת ידיים בניקוד ובחריטה שקועה. קווים מעוגלים ואחיזה המשולבת בחלקה העליון, בגוון שמתאים לפינה שלכם.",
+    "coverColor": "white",
+    "occasion": [
+      "gift"
+    ],
+    "category": "netilah",
+    "dimensions": "קוטר כ־130 מ״מ · גובה כ־114 מ״מ",
+    "included": [
+      "נטלה מודפסת בעיצוב הנבחר"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/026-gray-480.webp",
+        "large": "/assets/026-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/026-white-480.webp",
+        "large": "/assets/026-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/026-black-480.webp",
+        "large": "/assets/026-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/026-cream-480.webp",
+        "large": "/assets/026-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-026-480.webp",
+        "large": "/assets/marble/white-026-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-026-480.webp",
+        "large": "/assets/marble/granite-026-1200.webp"
+      }
+    },
+    "views": [
+      {
+        "id": "blessing",
+        "label": "הכיתוב",
+        "images": {
+          "gray": {
+            "small": "/assets/026-gray-480.webp",
+            "large": "/assets/026-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/026-white-480.webp",
+            "large": "/assets/026-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/026-black-480.webp",
+            "large": "/assets/026-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/026-cream-480.webp",
+            "large": "/assets/026-cream-1200.webp"
+          },
+          "marble-white": {
+            "small": "/assets/marble/white-026-480.webp",
+            "large": "/assets/marble/white-026-1200.webp"
+          },
+          "marble-granite": {
+            "small": "/assets/marble/granite-026-480.webp",
+            "large": "/assets/marble/granite-026-1200.webp"
+          }
+        }
+      }
+    ],
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "candleNote": false,
+    "isNew": true,
+    "keywords": [
+      "נטלה",
+      "נטלות",
+      "נטילת ידיים",
+      "כלי נטילה"
+    ]
+  },
+  {
+    "id": "027",
+    "name": "להבה",
+    "fullName": "נטלה — להבה",
+    "style": "כדורית · עיטור להבה",
+    "description": "נטלה כדורית עם עיטור להבה שקוע בצד אחד והכיתוב המנוקד על נטילת ידיים בצד השני. שילוב של צורה רכה וסמל בעל נוכחות, בארבעת גווני ממדאיקה.",
+    "coverColor": "cream",
+    "occasion": [
+      "gift"
+    ],
+    "category": "netilah",
+    "dimensions": "קוטר כ־130 מ״מ · גובה כ־114 מ״מ",
+    "included": [
+      "נטלה מודפסת בעיצוב הנבחר"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/027-gray-480.webp",
+        "large": "/assets/027-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/027-white-480.webp",
+        "large": "/assets/027-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/027-black-480.webp",
+        "large": "/assets/027-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/027-cream-480.webp",
+        "large": "/assets/027-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-027-480.webp",
+        "large": "/assets/marble/white-027-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-027-480.webp",
+        "large": "/assets/marble/granite-027-1200.webp"
+      }
+    },
+    "views": [
+      {
+        "id": "design",
+        "label": "העיטור",
+        "images": {
+          "gray": {
+            "small": "/assets/027-gray-480.webp",
+            "large": "/assets/027-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/027-white-480.webp",
+            "large": "/assets/027-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/027-black-480.webp",
+            "large": "/assets/027-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/027-cream-480.webp",
+            "large": "/assets/027-cream-1200.webp"
+          },
+          "marble-white": {
+            "small": "/assets/marble/white-027-480.webp",
+            "large": "/assets/marble/white-027-1200.webp"
+          },
+          "marble-granite": {
+            "small": "/assets/marble/granite-027-480.webp",
+            "large": "/assets/marble/granite-027-1200.webp"
+          }
+        }
+      },
+      {
+        "id": "blessing",
+        "label": "הכיתוב",
+        "images": {
+          "gray": {
+            "small": "/assets/027_BLESSING-gray-480.webp",
+            "large": "/assets/027_BLESSING-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/027_BLESSING-white-480.webp",
+            "large": "/assets/027_BLESSING-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/027_BLESSING-black-480.webp",
+            "large": "/assets/027_BLESSING-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/027_BLESSING-cream-480.webp",
+            "large": "/assets/027_BLESSING-cream-1200.webp"
+          }
+        }
+      }
+    ],
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "candleNote": false,
+    "isNew": true,
+    "keywords": [
+      "נטלה",
+      "נטלות",
+      "נטילת ידיים",
+      "כלי נטילה"
+    ]
+  },
+  {
+    "id": "028",
+    "name": "הרב יורם אברגל",
+    "fullName": "נטלה — הרב יורם אברגל",
+    "style": "כדורית · דיוקן וכיתוב",
+    "description": "נטלה כדורית עם דיוקן הרב יורם אברגל והקדשה שקועים בצד אחד, והכיתוב על נטילת ידיים בניקוד בצד השני. פריט עם משמעות, בצורה מעוגלת המשתלבת בבית.",
+    "coverColor": "cream",
+    "occasion": [
+      "heritage",
+      "gift"
+    ],
+    "category": "netilah",
+    "dimensions": "קוטר כ־130 מ״מ · גובה כ־114 מ״מ",
+    "included": [
+      "נטלה מודפסת בעיצוב הנבחר"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/028-gray-480.webp",
+        "large": "/assets/028-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/028-white-480.webp",
+        "large": "/assets/028-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/028-black-480.webp",
+        "large": "/assets/028-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/028-cream-480.webp",
+        "large": "/assets/028-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-028-480.webp",
+        "large": "/assets/marble/white-028-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-028-480.webp",
+        "large": "/assets/marble/granite-028-1200.webp"
+      }
+    },
+    "views": [
+      {
+        "id": "design",
+        "label": "העיטור",
+        "images": {
+          "gray": {
+            "small": "/assets/028-gray-480.webp",
+            "large": "/assets/028-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/028-white-480.webp",
+            "large": "/assets/028-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/028-black-480.webp",
+            "large": "/assets/028-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/028-cream-480.webp",
+            "large": "/assets/028-cream-1200.webp"
+          },
+          "marble-white": {
+            "small": "/assets/marble/white-028-480.webp",
+            "large": "/assets/marble/white-028-1200.webp"
+          },
+          "marble-granite": {
+            "small": "/assets/marble/granite-028-480.webp",
+            "large": "/assets/marble/granite-028-1200.webp"
+          }
+        }
+      },
+      {
+        "id": "blessing",
+        "label": "הכיתוב",
+        "images": {
+          "gray": {
+            "small": "/assets/028_BLESSING-gray-480.webp",
+            "large": "/assets/028_BLESSING-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/028_BLESSING-white-480.webp",
+            "large": "/assets/028_BLESSING-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/028_BLESSING-black-480.webp",
+            "large": "/assets/028_BLESSING-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/028_BLESSING-cream-480.webp",
+            "large": "/assets/028_BLESSING-cream-1200.webp"
+          }
+        }
+      }
+    ],
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "candleNote": false,
+    "isNew": true,
+    "keywords": [
+      "נטלה",
+      "נטלות",
+      "נטילת ידיים",
+      "כלי נטילה"
+    ]
+  },
+  {
+    "id": "029",
+    "name": "בבא סאלי",
+    "fullName": "נטלה — בבא סאלי",
+    "style": "כדורית · דיוקן וכיתוב",
+    "description": "נטלה כדורית עם דיוקן בבא סאלי והקדשה בחריטה שקועה, ובצדה השני הכיתוב המנוקד על נטילת ידיים. עיצוב שמחבר מסורת וקווים עכשוויים, בארבעה צבעים לבחירה.",
+    "coverColor": "gray",
+    "occasion": [
+      "heritage",
+      "gift"
+    ],
+    "category": "netilah",
+    "dimensions": "קוטר כ־130 מ״מ · גובה כ־114 מ״מ",
+    "included": [
+      "נטלה מודפסת בעיצוב הנבחר"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/029-gray-480.webp",
+        "large": "/assets/029-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/029-white-480.webp",
+        "large": "/assets/029-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/029-black-480.webp",
+        "large": "/assets/029-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/029-cream-480.webp",
+        "large": "/assets/029-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-029-480.webp",
+        "large": "/assets/marble/white-029-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-029-480.webp",
+        "large": "/assets/marble/granite-029-1200.webp"
+      }
+    },
+    "views": [
+      {
+        "id": "design",
+        "label": "העיטור",
+        "images": {
+          "gray": {
+            "small": "/assets/029-gray-480.webp",
+            "large": "/assets/029-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/029-white-480.webp",
+            "large": "/assets/029-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/029-black-480.webp",
+            "large": "/assets/029-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/029-cream-480.webp",
+            "large": "/assets/029-cream-1200.webp"
+          },
+          "marble-white": {
+            "small": "/assets/marble/white-029-480.webp",
+            "large": "/assets/marble/white-029-1200.webp"
+          },
+          "marble-granite": {
+            "small": "/assets/marble/granite-029-480.webp",
+            "large": "/assets/marble/granite-029-1200.webp"
+          }
+        }
+      },
+      {
+        "id": "blessing",
+        "label": "הכיתוב",
+        "images": {
+          "gray": {
+            "small": "/assets/029_BLESSING-gray-480.webp",
+            "large": "/assets/029_BLESSING-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/029_BLESSING-white-480.webp",
+            "large": "/assets/029_BLESSING-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/029_BLESSING-black-480.webp",
+            "large": "/assets/029_BLESSING-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/029_BLESSING-cream-480.webp",
+            "large": "/assets/029_BLESSING-cream-1200.webp"
+          }
+        }
+      }
+    ],
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "candleNote": false,
+    "isNew": true,
+    "keywords": [
+      "נטלה",
+      "נטלות",
+      "נטילת ידיים",
+      "כלי נטילה"
+    ]
+  },
+  {
+    "id": "NW_BLESSING",
+    "name": "על נטילת ידיים · גלים",
+    "fullName": "נטלה מסדרת גלים · על נטילת ידיים",
+    "style": "כדורית · גלים וכיתוב שקוע",
+    "description": "נטלה כדורית עם גלים מובלטים סביב הגוף והכיתוב המנוקד על נטילת ידיים בשקע עמוק יותר. אזור הכיתוב נשאר נקי כדי שהאותיות יבלטו לעין.",
+    "coverColor": "white",
+    "occasion": [
+      "gift"
+    ],
+    "category": "netilah",
+    "dimensions": "קוטר כ־130 מ״מ · גובה כ־114 מ״מ",
+    "included": [
+      "נטלה מודפסת מסדרת גלים, בעיצוב הנבחר"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/NW_BLESSING_R2-gray-480.webp",
+        "large": "/assets/NW_BLESSING_R2-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/NW_BLESSING_R2-white-480.webp",
+        "large": "/assets/NW_BLESSING_R2-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/NW_BLESSING_R2-black-480.webp",
+        "large": "/assets/NW_BLESSING_R2-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/NW_BLESSING_R2-cream-480.webp",
+        "large": "/assets/NW_BLESSING_R2-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-NW_BLESSING-480.webp",
+        "large": "/assets/marble/white-NW_BLESSING-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-NW_BLESSING-480.webp",
+        "large": "/assets/marble/granite-NW_BLESSING-1200.webp"
+      }
+    },
+    "views": [
+      {
+        "id": "blessing",
+        "label": "הכיתוב",
+        "images": {
+          "gray": {
+            "small": "/assets/NW_BLESSING_R2-gray-480.webp",
+            "large": "/assets/NW_BLESSING_R2-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/NW_BLESSING_R2-white-480.webp",
+            "large": "/assets/NW_BLESSING_R2-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/NW_BLESSING_R2-black-480.webp",
+            "large": "/assets/NW_BLESSING_R2-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/NW_BLESSING_R2-cream-480.webp",
+            "large": "/assets/NW_BLESSING_R2-cream-1200.webp"
+          },
+          "marble-white": {
+            "small": "/assets/marble/white-NW_BLESSING-480.webp",
+            "large": "/assets/marble/white-NW_BLESSING-1200.webp"
+          },
+          "marble-granite": {
+            "small": "/assets/marble/granite-NW_BLESSING-480.webp",
+            "large": "/assets/marble/granite-NW_BLESSING-1200.webp"
+          }
+        }
+      },
+      {
+        "id": "texture",
+        "label": "הגלים מקרוב",
+        "images": {
+          "gray": {
+            "small": "/assets/NW_BLESSING_TEXTURE-gray-480.webp",
+            "large": "/assets/NW_BLESSING_TEXTURE-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/NW_BLESSING_TEXTURE-white-480.webp",
+            "large": "/assets/NW_BLESSING_TEXTURE-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/NW_BLESSING_TEXTURE-black-480.webp",
+            "large": "/assets/NW_BLESSING_TEXTURE-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/NW_BLESSING_TEXTURE-cream-480.webp",
+            "large": "/assets/NW_BLESSING_TEXTURE-cream-1200.webp"
+          }
+        }
+      }
+    ],
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "candleNote": false,
+    "isNew": true,
+    "keywords": [
+      "נטלה",
+      "נטלות",
+      "נטילת ידיים",
+      "כלי נטילה",
+      "גלים",
+      "מרקם גלים",
+      "חריטה שקועה"
+    ],
+    "collection": "waves"
+  },
+  {
+    "id": "NW_FLAME",
+    "name": "להבה · גלים",
+    "fullName": "נטלה מסדרת גלים · להבה",
+    "style": "כדורית · גלים וכיתוב שקוע",
+    "description": "מרקם גלים עוטף את הגוף הכדורי. בצד אחד עיטור להבה שקוע, ובצד השני הכיתוב המנוקד על נטילת ידיים בחריטה עמוקה יותר.",
+    "coverColor": "cream",
+    "occasion": [
+      "gift"
+    ],
+    "category": "netilah",
+    "dimensions": "קוטר כ־130 מ״מ · גובה כ־114 מ״מ",
+    "included": [
+      "נטלה מודפסת מסדרת גלים, בעיצוב הנבחר"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/NW_FLAME_R2-gray-480.webp",
+        "large": "/assets/NW_FLAME_R2-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/NW_FLAME_R2-white-480.webp",
+        "large": "/assets/NW_FLAME_R2-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/NW_FLAME_R2-black-480.webp",
+        "large": "/assets/NW_FLAME_R2-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/NW_FLAME_R2-cream-480.webp",
+        "large": "/assets/NW_FLAME_R2-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-NW_FLAME-480.webp",
+        "large": "/assets/marble/white-NW_FLAME-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-NW_FLAME-480.webp",
+        "large": "/assets/marble/granite-NW_FLAME-1200.webp"
+      }
+    },
+    "views": [
+      {
+        "id": "design",
+        "label": "העיטור",
+        "images": {
+          "gray": {
+            "small": "/assets/NW_FLAME_R2-gray-480.webp",
+            "large": "/assets/NW_FLAME_R2-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/NW_FLAME_R2-white-480.webp",
+            "large": "/assets/NW_FLAME_R2-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/NW_FLAME_R2-black-480.webp",
+            "large": "/assets/NW_FLAME_R2-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/NW_FLAME_R2-cream-480.webp",
+            "large": "/assets/NW_FLAME_R2-cream-1200.webp"
+          },
+          "marble-white": {
+            "small": "/assets/marble/white-NW_FLAME-480.webp",
+            "large": "/assets/marble/white-NW_FLAME-1200.webp"
+          },
+          "marble-granite": {
+            "small": "/assets/marble/granite-NW_FLAME-480.webp",
+            "large": "/assets/marble/granite-NW_FLAME-1200.webp"
+          }
+        }
+      },
+      {
+        "id": "blessing",
+        "label": "הכיתוב",
+        "images": {
+          "gray": {
+            "small": "/assets/NW_FLAME_R2_BLESSING-gray-480.webp",
+            "large": "/assets/NW_FLAME_R2_BLESSING-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/NW_FLAME_R2_BLESSING-white-480.webp",
+            "large": "/assets/NW_FLAME_R2_BLESSING-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/NW_FLAME_R2_BLESSING-black-480.webp",
+            "large": "/assets/NW_FLAME_R2_BLESSING-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/NW_FLAME_R2_BLESSING-cream-480.webp",
+            "large": "/assets/NW_FLAME_R2_BLESSING-cream-1200.webp"
+          }
+        }
+      },
+      {
+        "id": "texture",
+        "label": "הגלים מקרוב",
+        "images": {
+          "gray": {
+            "small": "/assets/NW_FLAME_TEXTURE-gray-480.webp",
+            "large": "/assets/NW_FLAME_TEXTURE-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/NW_FLAME_TEXTURE-white-480.webp",
+            "large": "/assets/NW_FLAME_TEXTURE-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/NW_FLAME_TEXTURE-black-480.webp",
+            "large": "/assets/NW_FLAME_TEXTURE-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/NW_FLAME_TEXTURE-cream-480.webp",
+            "large": "/assets/NW_FLAME_TEXTURE-cream-1200.webp"
+          }
+        }
+      }
+    ],
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "candleNote": false,
+    "isNew": true,
+    "keywords": [
+      "נטלה",
+      "נטלות",
+      "נטילת ידיים",
+      "כלי נטילה",
+      "גלים",
+      "מרקם גלים",
+      "חריטה שקועה"
+    ],
+    "collection": "waves"
+  },
+  {
+    "id": "NW_YORAM",
+    "name": "הרב יורם אברגל · גלים",
+    "fullName": "נטלה מסדרת גלים · הרב יורם אברגל",
+    "style": "כדורית · גלים וכיתוב שקוע",
+    "description": "נטלה כדורית במרקם גלים, עם דיוקן הרב יורם אברגל והקדשה בצד אחד והכיתוב המנוקד על נטילת ידיים בצד השני. הכיתוב וההקדשה הועמקו, והמשטח סביבם נשאר חלק.",
+    "coverColor": "cream",
+    "occasion": [
+      "heritage",
+      "gift"
+    ],
+    "category": "netilah",
+    "dimensions": "קוטר כ־130 מ״מ · גובה כ־114 מ״מ",
+    "included": [
+      "נטלה מודפסת מסדרת גלים, בעיצוב הנבחר"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/NW_YORAM_R2-gray-480.webp",
+        "large": "/assets/NW_YORAM_R2-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/NW_YORAM_R2-white-480.webp",
+        "large": "/assets/NW_YORAM_R2-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/NW_YORAM_R2-black-480.webp",
+        "large": "/assets/NW_YORAM_R2-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/NW_YORAM_R2-cream-480.webp",
+        "large": "/assets/NW_YORAM_R2-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-NW_YORAM-480.webp",
+        "large": "/assets/marble/white-NW_YORAM-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-NW_YORAM-480.webp",
+        "large": "/assets/marble/granite-NW_YORAM-1200.webp"
+      }
+    },
+    "views": [
+      {
+        "id": "design",
+        "label": "הדיוקן וההקדשה",
+        "images": {
+          "gray": {
+            "small": "/assets/NW_YORAM_R2-gray-480.webp",
+            "large": "/assets/NW_YORAM_R2-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/NW_YORAM_R2-white-480.webp",
+            "large": "/assets/NW_YORAM_R2-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/NW_YORAM_R2-black-480.webp",
+            "large": "/assets/NW_YORAM_R2-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/NW_YORAM_R2-cream-480.webp",
+            "large": "/assets/NW_YORAM_R2-cream-1200.webp"
+          },
+          "marble-white": {
+            "small": "/assets/marble/white-NW_YORAM-480.webp",
+            "large": "/assets/marble/white-NW_YORAM-1200.webp"
+          },
+          "marble-granite": {
+            "small": "/assets/marble/granite-NW_YORAM-480.webp",
+            "large": "/assets/marble/granite-NW_YORAM-1200.webp"
+          }
+        }
+      },
+      {
+        "id": "blessing",
+        "label": "הכיתוב",
+        "images": {
+          "gray": {
+            "small": "/assets/NW_YORAM_R2_BLESSING-gray-480.webp",
+            "large": "/assets/NW_YORAM_R2_BLESSING-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/NW_YORAM_R2_BLESSING-white-480.webp",
+            "large": "/assets/NW_YORAM_R2_BLESSING-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/NW_YORAM_R2_BLESSING-black-480.webp",
+            "large": "/assets/NW_YORAM_R2_BLESSING-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/NW_YORAM_R2_BLESSING-cream-480.webp",
+            "large": "/assets/NW_YORAM_R2_BLESSING-cream-1200.webp"
+          }
+        }
+      },
+      {
+        "id": "texture",
+        "label": "הגלים מקרוב",
+        "images": {
+          "gray": {
+            "small": "/assets/NW_YORAM_TEXTURE-gray-480.webp",
+            "large": "/assets/NW_YORAM_TEXTURE-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/NW_YORAM_TEXTURE-white-480.webp",
+            "large": "/assets/NW_YORAM_TEXTURE-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/NW_YORAM_TEXTURE-black-480.webp",
+            "large": "/assets/NW_YORAM_TEXTURE-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/NW_YORAM_TEXTURE-cream-480.webp",
+            "large": "/assets/NW_YORAM_TEXTURE-cream-1200.webp"
+          }
+        }
+      }
+    ],
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "candleNote": false,
+    "isNew": true,
+    "keywords": [
+      "נטלה",
+      "נטלות",
+      "נטילת ידיים",
+      "כלי נטילה",
+      "גלים",
+      "מרקם גלים",
+      "חריטה שקועה"
+    ],
+    "collection": "waves"
+  },
+  {
+    "id": "NW_BABA",
+    "name": "בבא סאלי · גלים",
+    "fullName": "נטלה מסדרת גלים · בבא סאלי",
+    "style": "כדורית · גלים וכיתוב שקוע",
+    "description": "מרקם גלים על הגוף הכדורי, עם דיוקן והקדשה לבבא סאלי מצד אחד וברכת על נטילת ידיים בניקוד מהצד השני. הכיתוב וההקדשה הועמקו.",
+    "coverColor": "gray",
+    "occasion": [
+      "heritage",
+      "gift"
+    ],
+    "category": "netilah",
+    "dimensions": "קוטר כ־130 מ״מ · גובה כ־114 מ״מ",
+    "included": [
+      "נטלה מודפסת מסדרת גלים, בעיצוב הנבחר"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/NW_BABA_R2-gray-480.webp",
+        "large": "/assets/NW_BABA_R2-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/NW_BABA_R2-white-480.webp",
+        "large": "/assets/NW_BABA_R2-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/NW_BABA_R2-black-480.webp",
+        "large": "/assets/NW_BABA_R2-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/NW_BABA_R2-cream-480.webp",
+        "large": "/assets/NW_BABA_R2-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-NW_BABA-480.webp",
+        "large": "/assets/marble/white-NW_BABA-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-NW_BABA-480.webp",
+        "large": "/assets/marble/granite-NW_BABA-1200.webp"
+      }
+    },
+    "views": [
+      {
+        "id": "design",
+        "label": "הדיוקן וההקדשה",
+        "images": {
+          "gray": {
+            "small": "/assets/NW_BABA_R2-gray-480.webp",
+            "large": "/assets/NW_BABA_R2-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/NW_BABA_R2-white-480.webp",
+            "large": "/assets/NW_BABA_R2-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/NW_BABA_R2-black-480.webp",
+            "large": "/assets/NW_BABA_R2-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/NW_BABA_R2-cream-480.webp",
+            "large": "/assets/NW_BABA_R2-cream-1200.webp"
+          },
+          "marble-white": {
+            "small": "/assets/marble/white-NW_BABA-480.webp",
+            "large": "/assets/marble/white-NW_BABA-1200.webp"
+          },
+          "marble-granite": {
+            "small": "/assets/marble/granite-NW_BABA-480.webp",
+            "large": "/assets/marble/granite-NW_BABA-1200.webp"
+          }
+        }
+      },
+      {
+        "id": "blessing",
+        "label": "הכיתוב",
+        "images": {
+          "gray": {
+            "small": "/assets/NW_BABA_R2_BLESSING-gray-480.webp",
+            "large": "/assets/NW_BABA_R2_BLESSING-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/NW_BABA_R2_BLESSING-white-480.webp",
+            "large": "/assets/NW_BABA_R2_BLESSING-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/NW_BABA_R2_BLESSING-black-480.webp",
+            "large": "/assets/NW_BABA_R2_BLESSING-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/NW_BABA_R2_BLESSING-cream-480.webp",
+            "large": "/assets/NW_BABA_R2_BLESSING-cream-1200.webp"
+          }
+        }
+      },
+      {
+        "id": "texture",
+        "label": "הגלים מקרוב",
+        "images": {
+          "gray": {
+            "small": "/assets/NW_BABA_TEXTURE-gray-480.webp",
+            "large": "/assets/NW_BABA_TEXTURE-gray-1200.webp"
+          },
+          "white": {
+            "small": "/assets/NW_BABA_TEXTURE-white-480.webp",
+            "large": "/assets/NW_BABA_TEXTURE-white-1200.webp"
+          },
+          "black": {
+            "small": "/assets/NW_BABA_TEXTURE-black-480.webp",
+            "large": "/assets/NW_BABA_TEXTURE-black-1200.webp"
+          },
+          "cream": {
+            "small": "/assets/NW_BABA_TEXTURE-cream-480.webp",
+            "large": "/assets/NW_BABA_TEXTURE-cream-1200.webp"
+          }
+        }
+      }
+    ],
+    "price": null,
+    "published": true,
+    "baseOnly": false,
+    "candleNote": false,
+    "isNew": true,
+    "keywords": [
+      "נטלה",
+      "נטלות",
+      "נטילת ידיים",
+      "כלי נטילה",
+      "גלים",
+      "מרקם גלים",
+      "חריטה שקועה"
+    ],
+    "collection": "waves"
+  },
+  {
+    "id": "024",
+    "name": "שבת",
+    "fullName": "מתקן לנר — שבת",
+    "category": "candle",
+    "style": "כיתוב גדול ושקוע",
+    "description": "מתקן לנר עם המילה שבת בכתב פרנק־ריהל עבה וגדול, בחריטה שקועה ומשופעת. בן הזוג של מתקן שלום בסט הדלקת נרות שבת.",
+    "dimensions": "גובה 65 מ״מ · פתח לכוס בקוטר 53 מ״מ",
+    "included": [
+      "גוף מתקן הנר המודפס"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/024-gray-480.webp",
+        "large": "/assets/024-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/024-white-480.webp",
+        "large": "/assets/024-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/024-black-480.webp",
+        "large": "/assets/024-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/024-cream-480.webp",
+        "large": "/assets/024-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-024-480.webp",
+        "large": "/assets/marble/white-024-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-024-480.webp",
+        "large": "/assets/marble/granite-024-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "isNew": true,
+    "coverColor": "cream",
+    "baseOnly": false,
+    "occasion": [
+      "gift",
+      "shabbat"
+    ]
+  },
+  {
+    "id": "025",
+    "name": "שלום",
+    "fullName": "מתקן לנר — שלום",
+    "category": "candle",
+    "style": "כיתוב גדול ושקוע",
+    "description": "מתקן לנר עם המילה שלום בכתב פרנק־ריהל עבה וגדול, בחריטה שקועה ומשופעת. משתלב עם מתקן שבת וגם כפריט מעוצב בפני עצמו.",
+    "dimensions": "גובה 65 מ״מ · פתח לכוס בקוטר 53 מ״מ",
+    "included": [
+      "גוף מתקן הנר המודפס"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/025-gray-480.webp",
+        "large": "/assets/025-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/025-white-480.webp",
+        "large": "/assets/025-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/025-black-480.webp",
+        "large": "/assets/025-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/025-cream-480.webp",
+        "large": "/assets/025-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-025-480.webp",
+        "large": "/assets/marble/white-025-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-025-480.webp",
+        "large": "/assets/marble/granite-025-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "isNew": true,
+    "coverColor": "gray",
+    "baseOnly": false,
+    "occasion": [
+      "gift",
+      "shabbat",
+      "appreciation"
+    ]
+  },
+  {
+    "id": "019",
+    "name": "רחל אימנו",
+    "fullName": "קופת צדקה — רחל אימנו — פאות גיאומטריות",
+    "category": "bank",
+    "style": "פאות גיאומטריות",
+    "description": "קופת צדקה עם מעטפת פאות גיאומטריות ועיטור רחל אימנו שקוע. כוללת מכסה נפרד בהברגה עם חריץ למטבעות.",
+    "dimensions": "קוטר 80 מ״מ · גובה 90 מ״מ",
+    "included": [
+      "גוף קופת צדקה",
+      "מכסה בהברגה עם חריץ למטבעות"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/019-gray-480.webp",
+        "large": "/assets/019-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/019-white-480.webp",
+        "large": "/assets/019-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/019-black-480.webp",
+        "large": "/assets/019-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/019-cream-480.webp",
+        "large": "/assets/019-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-019-480.webp",
+        "large": "/assets/marble/white-019-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-019-480.webp",
+        "large": "/assets/marble/granite-019-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "rachel"
+    ]
+  },
+  {
+    "id": "020",
+    "name": "נר רחל אימנו",
+    "fullName": "מתקן לנר — נר רחל אימנו — פאות גיאומטריות",
+    "category": "candle",
+    "style": "פאות גיאומטריות",
+    "description": "מתקן לכוס זכוכית עם מעטפת מצולעת ועיטור רחל אימנו שקוע, כחלק מהסט הגיאומטרי.",
+    "dimensions": "גובה 65 מ״מ · פתח לכוס בקוטר 53 מ״מ",
+    "included": [
+      "גוף מתקן הנר המודפס"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/020-gray-480.webp",
+        "large": "/assets/020-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/020-white-480.webp",
+        "large": "/assets/020-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/020-black-480.webp",
+        "large": "/assets/020-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/020-cream-480.webp",
+        "large": "/assets/020-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-020-480.webp",
+        "large": "/assets/marble/white-020-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-020-480.webp",
+        "large": "/assets/marble/granite-020-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "rachel"
+    ]
+  },
+  {
+    "id": "021",
+    "name": "סגולת רחל אימנו",
+    "fullName": "לוח ברכה — סגולת רחל אימנו — פאות גיאומטריות",
+    "category": "plaque",
+    "style": "פאות גיאומטריות · כולל מעמד",
+    "description": "לוח סגולת רחל אימנו בגודל A5 עם מסגרת פאות גיאומטריות, נוסח ללא ניקוד ומקום לבקשה אישית. כולל מעמד גיאומטרי נפרד.",
+    "dimensions": "לוח A5 · רוחב 148 מ״מ · גובה 210 מ״מ",
+    "included": [
+      "לוח ברכה",
+      "מעמד נפרד תואם"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/021-gray-480.webp",
+        "large": "/assets/021-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/021-white-480.webp",
+        "large": "/assets/021-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/021-black-480.webp",
+        "large": "/assets/021-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/021-cream-480.webp",
+        "large": "/assets/021-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-021-480.webp",
+        "large": "/assets/marble/white-021-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-021-480.webp",
+        "large": "/assets/marble/granite-021-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "includesModelIds": [
+      "023"
+    ],
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "rachel"
+    ]
+  },
+  {
+    "id": "022",
+    "name": "מגש אליפסה",
+    "fullName": "מגש אליפסה — פאות גיאומטריות",
+    "category": "tray",
+    "style": "פאות גיאומטריות",
+    "description": "מגש אליפטי עם דופן חיצונית מפוסלת בפאות גיאומטריות ופנים פנוי לסידור פריטי הסט.",
+    "dimensions": "250 × 205 מ״מ · גובה 25 מ״מ",
+    "included": [
+      "מגש אליפטי"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/022-gray-480.webp",
+        "large": "/assets/022-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/022-white-480.webp",
+        "large": "/assets/022-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/022-black-480.webp",
+        "large": "/assets/022-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/022-cream-480.webp",
+        "large": "/assets/022-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-022-480.webp",
+        "large": "/assets/marble/white-022-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-022-480.webp",
+        "large": "/assets/marble/granite-022-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift"
+    ]
+  },
+  {
+    "id": "023",
+    "name": "מעמד ללוח ברכה",
+    "fullName": "מעמד ללוח ברכה — פאות גיאומטריות",
+    "category": "stand",
+    "style": "פאות גיאומטריות",
+    "description": "מעמד קומפקטי ונפרד ללוח הברכה הגיאומטרי. מתאים גם כפריט משלים למי שכבר יש לו לוח מהדגם הזה.",
+    "dimensions": "100 × 50 מ״מ · גובה 16 מ״מ",
+    "included": [
+      "מעמד גיאומטרי ללוח"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/023-gray-480.webp",
+        "large": "/assets/023-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/023-white-480.webp",
+        "large": "/assets/023-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/023-black-480.webp",
+        "large": "/assets/023-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/023-cream-480.webp",
+        "large": "/assets/023-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-023-480.webp",
+        "large": "/assets/marble/white-023-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-023-480.webp",
+        "large": "/assets/marble/granite-023-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift"
+    ]
+  },
+  {
+    "id": "002",
+    "name": "רחל אימנו",
+    "fullName": "קופת צדקה — רחל אימנו",
+    "category": "bank",
+    "style": "קלאסי",
+    "description": "קופת צדקה עם הכיתוב צדקה בחלק העליון ועיטור רחל אימנו בחריטה שקועה.",
+    "dimensions": "קוטר 80 מ״מ · גובה 90 מ״מ",
+    "included": [
+      "גוף קופת צדקה",
+      "מכסה בהברגה עם חריץ למטבעות"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/002-gray-480.webp",
+        "large": "/assets/002-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/002-white-480.webp",
+        "large": "/assets/002-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/002-black-480.webp",
+        "large": "/assets/002-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/002-cream-480.webp",
+        "large": "/assets/002-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-002-480.webp",
+        "large": "/assets/marble/white-002-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-002-480.webp",
+        "large": "/assets/marble/granite-002-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "rachel"
+    ]
+  },
+  {
+    "id": "011",
+    "name": "נר רחל אימנו",
+    "fullName": "מתקן לנר — נר רחל אימנו",
+    "category": "candle",
+    "style": "קלאסי",
+    "description": "מתקן לנר המבוסס על עיטור נר רחל אימנו, עם פרטים וכיתוב שקועים.",
+    "dimensions": "גובה 65 מ״מ · פתח לכוס בקוטר 53 מ״מ",
+    "included": [
+      "גוף מתקן הנר המודפס"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/011-gray-480.webp",
+        "large": "/assets/011-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/011-white-480.webp",
+        "large": "/assets/011-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/011-black-480.webp",
+        "large": "/assets/011-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/011-cream-480.webp",
+        "large": "/assets/011-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-011-480.webp",
+        "large": "/assets/marble/white-011-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-011-480.webp",
+        "large": "/assets/marble/granite-011-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "rachel"
+    ]
+  },
+  {
+    "id": "005",
+    "name": "סגולת רחל אימנו",
+    "fullName": "לוח ברכה — סגולת רחל אימנו",
+    "category": "plaque",
+    "style": "קלאסי · כולל מעמד",
+    "description": "לוח ברכה בגודל A5 עם פינות מעוגלות, נוסח ללא ניקוד ומקום לבקשה אישית. כולל מעמד נפרד וקומפקטי.",
+    "dimensions": "לוח A5 · רוחב 148 מ״מ · גובה 210 מ״מ",
+    "included": [
+      "לוח ברכה",
+      "מעמד נפרד תואם"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/005-gray-480.webp",
+        "large": "/assets/005-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/005-white-480.webp",
+        "large": "/assets/005-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/005-black-480.webp",
+        "large": "/assets/005-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/005-cream-480.webp",
+        "large": "/assets/005-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-005-480.webp",
+        "large": "/assets/marble/white-005-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-005-480.webp",
+        "large": "/assets/marble/granite-005-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "rachel"
+    ]
+  },
+  {
+    "id": "003",
+    "name": "האש שלי",
+    "fullName": "קופת צדקה — האש שלי",
+    "category": "bank",
+    "style": "קלאסי",
+    "description": "קופת צדקה גלילית עם כיתוב צדקה ועיטור האש שלי בחריטה שקועה.",
+    "dimensions": "קוטר 80 מ״מ · גובה 90 מ״מ",
+    "included": [
+      "גוף קופת צדקה",
+      "מכסה בהברגה עם חריץ למטבעות"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/003-gray-480.webp",
+        "large": "/assets/003-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/003-white-480.webp",
+        "large": "/assets/003-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/003-black-480.webp",
+        "large": "/assets/003-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/003-cream-480.webp",
+        "large": "/assets/003-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-003-480.webp",
+        "large": "/assets/marble/white-003-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-003-480.webp",
+        "large": "/assets/marble/granite-003-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift"
+    ]
+  },
+  {
+    "id": "014",
+    "name": "נר האש שלי",
+    "fullName": "מתקן לנר — נר האש שלי",
+    "category": "candle",
+    "style": "קלאסי",
+    "description": "מתקן לנר עם עיטור האש שלי, להתאמה לקופת הצדקה מאותה קולקציה.",
+    "dimensions": "גובה 65 מ״מ · פתח לכוס בקוטר 53 מ״מ",
+    "included": [
+      "גוף מתקן הנר המודפס"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/014-gray-480.webp",
+        "large": "/assets/014-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/014-white-480.webp",
+        "large": "/assets/014-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/014-black-480.webp",
+        "large": "/assets/014-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/014-cream-480.webp",
+        "large": "/assets/014-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-014-480.webp",
+        "large": "/assets/marble/white-014-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-014-480.webp",
+        "large": "/assets/marble/granite-014-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift"
+    ]
+  },
+  {
+    "id": "018",
+    "name": "קופת צדקה מחורצת",
+    "fullName": "קופת צדקה מחורצת",
+    "category": "bank",
+    "style": "חריצים אנכיים",
+    "description": "קופת צדקה עם חריצים אנכיים סביב הגוף וכיתוב צדקה שקוע. מכסה נפרד בהברגה עם חריץ למטבעות.",
+    "dimensions": "קוטר 80 מ״מ · גובה 90 מ״מ",
+    "included": [
+      "גוף קופת צדקה",
+      "מכסה בהברגה עם חריץ למטבעות"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/018-gray-480.webp",
+        "large": "/assets/018-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/018-white-480.webp",
+        "large": "/assets/018-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/018-black-480.webp",
+        "large": "/assets/018-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/018-cream-480.webp",
+        "large": "/assets/018-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-018-480.webp",
+        "large": "/assets/marble/white-018-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-018-480.webp",
+        "large": "/assets/marble/granite-018-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift"
+    ]
+  },
+  {
+    "id": "015",
+    "name": "אשת חיל",
+    "fullName": "לוח ברכה — אשת חיל",
+    "category": "plaque",
+    "style": "קלאסי · כולל מעמד",
+    "description": "לוח אשת חיל בגודל A5, עם פינות מעוגלות ונוסח ללא ניקוד בפונט פרנק־ריהל. כולל מעמד נפרד.",
+    "dimensions": "לוח A5 · רוחב 148 מ״מ · גובה 210 מ״מ",
+    "included": [
+      "לוח ברכה",
+      "מעמד נפרד תואם"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/015-gray-480.webp",
+        "large": "/assets/015-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/015-white-480.webp",
+        "large": "/assets/015-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/015-black-480.webp",
+        "large": "/assets/015-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/015-cream-480.webp",
+        "large": "/assets/015-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-015-480.webp",
+        "large": "/assets/marble/white-015-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-015-480.webp",
+        "large": "/assets/marble/granite-015-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "appreciation"
+    ]
+  },
+  {
+    "id": "016",
+    "name": "מזמור לתודה",
+    "fullName": "לוח ברכה — מזמור לתודה",
+    "category": "plaque",
+    "style": "קלאסי · כולל מעמד",
+    "description": "לוח מזמור לתודה בגודל A5, עם כותרת מודגשת ונוסח ללא ניקוד בפונט פרנק־ריהל. כולל מעמד נפרד.",
+    "dimensions": "לוח A5 · רוחב 148 מ״מ · גובה 210 מ״מ",
+    "included": [
+      "לוח ברכה",
+      "מעמד נפרד תואם"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/016-gray-480.webp",
+        "large": "/assets/016-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/016-white-480.webp",
+        "large": "/assets/016-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/016-black-480.webp",
+        "large": "/assets/016-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/016-cream-480.webp",
+        "large": "/assets/016-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-016-480.webp",
+        "large": "/assets/marble/white-016-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-016-480.webp",
+        "large": "/assets/marble/granite-016-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "gratitude"
+    ]
+  },
+  {
+    "id": "017",
+    "name": "סדר הדלקת נרות שבת",
+    "fullName": "לוח ברכה — סדר הדלקת נרות שבת",
+    "category": "plaque",
+    "style": "קלאסי · כולל מעמד",
+    "description": "לוח בגודל A5 עם ברכת הדלקת נרות שבת ותפילת יהי רצון, ללא ניקוד. הברכה הראשית גדולה משאר הטקסט. כולל מעמד נפרד.",
+    "dimensions": "לוח A5 · רוחב 148 מ״מ · גובה 210 מ״מ",
+    "included": [
+      "לוח ברכה",
+      "מעמד נפרד תואם"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/017-gray-480.webp",
+        "large": "/assets/017-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/017-white-480.webp",
+        "large": "/assets/017-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/017-black-480.webp",
+        "large": "/assets/017-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/017-cream-480.webp",
+        "large": "/assets/017-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-017-480.webp",
+        "large": "/assets/marble/white-017-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-017-480.webp",
+        "large": "/assets/marble/granite-017-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "shabbat"
+    ]
+  },
+  {
+    "id": "007",
+    "name": "הרב יורם אברגל",
+    "fullName": "קופת צדקה — הרב יורם אברגל",
+    "category": "bank",
+    "style": "קלאסי",
+    "description": "קופת צדקה עם כיתוב צדקה ודיוקן הרב יורם אברגל בחריטה שקועה.",
+    "dimensions": "קוטר 80 מ״מ · גובה 90 מ״מ",
+    "included": [
+      "גוף קופת צדקה",
+      "מכסה בהברגה עם חריץ למטבעות"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/007-gray-480.webp",
+        "large": "/assets/007-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/007-white-480.webp",
+        "large": "/assets/007-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/007-black-480.webp",
+        "large": "/assets/007-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/007-cream-480.webp",
+        "large": "/assets/007-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-007-480.webp",
+        "large": "/assets/marble/white-007-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-007-480.webp",
+        "large": "/assets/marble/granite-007-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "heritage"
+    ]
+  },
+  {
+    "id": "009",
+    "name": "הרב יורם אברגל",
+    "fullName": "מתקן לנר — הרב יורם אברגל",
+    "category": "candle",
+    "style": "קלאסי",
+    "description": "מתקן גלילי לכוס זכוכית עם דיוקן הרב יורם אברגל בחריטה שקועה.",
+    "dimensions": "גובה 65 מ״מ · פתח לכוס בקוטר 53 מ״מ",
+    "included": [
+      "גוף מתקן הנר המודפס"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/009-gray-480.webp",
+        "large": "/assets/009-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/009-white-480.webp",
+        "large": "/assets/009-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/009-black-480.webp",
+        "large": "/assets/009-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/009-cream-480.webp",
+        "large": "/assets/009-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-009-480.webp",
+        "large": "/assets/marble/white-009-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-009-480.webp",
+        "large": "/assets/marble/granite-009-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "heritage"
+    ]
+  },
+  {
+    "id": "008",
+    "name": "בבא סאלי",
+    "fullName": "קופת צדקה — בבא סאלי",
+    "category": "bank",
+    "style": "קלאסי",
+    "description": "קופת צדקה עם כיתוב צדקה ודיוקן בבא סאלי בחריטה שקועה.",
+    "dimensions": "קוטר 80 מ״מ · גובה 90 מ״מ",
+    "included": [
+      "גוף קופת צדקה",
+      "מכסה בהברגה עם חריץ למטבעות"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/008-gray-480.webp",
+        "large": "/assets/008-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/008-white-480.webp",
+        "large": "/assets/008-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/008-black-480.webp",
+        "large": "/assets/008-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/008-cream-480.webp",
+        "large": "/assets/008-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-008-480.webp",
+        "large": "/assets/marble/white-008-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-008-480.webp",
+        "large": "/assets/marble/granite-008-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "heritage"
+    ]
+  },
+  {
+    "id": "010",
+    "name": "בבא סאלי",
+    "fullName": "מתקן לנר — בבא סאלי",
+    "category": "candle",
+    "style": "קלאסי",
+    "description": "מתקן גלילי לכוס זכוכית עם דיוקן בבא סאלי בחריטה שקועה.",
+    "dimensions": "גובה 65 מ״מ · פתח לכוס בקוטר 53 מ״מ",
+    "included": [
+      "גוף מתקן הנר המודפס"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/010-gray-480.webp",
+        "large": "/assets/010-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/010-white-480.webp",
+        "large": "/assets/010-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/010-black-480.webp",
+        "large": "/assets/010-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/010-cream-480.webp",
+        "large": "/assets/010-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-010-480.webp",
+        "large": "/assets/marble/white-010-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-010-480.webp",
+        "large": "/assets/marble/granite-010-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "heritage"
+    ]
+  },
+  {
+    "id": "012",
+    "name": "לעילוי נשמת",
+    "fullName": "מתקן לנר — לעילוי נשמת",
+    "category": "candle",
+    "style": "קלאסי",
+    "description": "מתקן לנר עם כיתוב לעילוי נשמת והקדשה כפי שמופיעה בדוגמה.",
+    "dimensions": "גובה 65 מ״מ · פתח לכוס בקוטר 53 מ״מ",
+    "included": [
+      "גוף מתקן הנר המודפס"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/012-gray-480.webp",
+        "large": "/assets/012-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/012-white-480.webp",
+        "large": "/assets/012-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/012-black-480.webp",
+        "large": "/assets/012-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/012-cream-480.webp",
+        "large": "/assets/012-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-012-480.webp",
+        "large": "/assets/marble/white-012-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-012-480.webp",
+        "large": "/assets/marble/granite-012-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift"
+    ]
+  },
+  {
+    "id": "013",
+    "name": "הריני מדליקה",
+    "fullName": "מתקן לנר — הריני מדליקה",
+    "category": "candle",
+    "style": "קלאסי",
+    "description": "מתקן לכוס זכוכית עם עיטור הריני מדליקה בחריטה שקועה.",
+    "dimensions": "גובה 65 מ״מ · פתח לכוס בקוטר 53 מ״מ",
+    "included": [
+      "גוף מתקן הנר המודפס"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/013-gray-480.webp",
+        "large": "/assets/013-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/013-white-480.webp",
+        "large": "/assets/013-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/013-black-480.webp",
+        "large": "/assets/013-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/013-cream-480.webp",
+        "large": "/assets/013-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-013-480.webp",
+        "large": "/assets/marble/white-013-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-013-480.webp",
+        "large": "/assets/marble/granite-013-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": true,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift",
+      "shabbat"
+    ]
+  },
+  {
+    "id": "001",
+    "name": "חלקה",
+    "fullName": "קופת צדקה — חלקה",
+    "category": "bank",
+    "style": "חלק ונקי",
+    "description": "קופת צדקה גלילית בקווים נקיים, עם מכסה נפרד בהברגה וחריץ להכנסת מטבעות.",
+    "dimensions": "קוטר 80 מ״מ · גובה 90 מ״מ",
+    "included": [
+      "גוף קופת צדקה",
+      "מכסה בהברגה עם חריץ למטבעות"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/001-gray-480.webp",
+        "large": "/assets/001-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/001-white-480.webp",
+        "large": "/assets/001-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/001-black-480.webp",
+        "large": "/assets/001-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/001-cream-480.webp",
+        "large": "/assets/001-cream-1200.webp"
+      }
+    },
+    "price": null,
+    "published": false,
+    "candleNote": false,
+    "baseOnly": true,
+    "coverColor": "cream",
+    "occasion": [
+      "gift"
+    ]
+  },
+  {
+    "id": "004",
+    "name": "בסיס חלק",
+    "fullName": "מתקן לנר — בסיס חלק",
+    "category": "candle",
+    "style": "חלק ונקי",
+    "description": "מתקן גלילי לכוס זכוכית, בעיצוב חלק המשתלב עם שאר פריטי הקולקציה.",
+    "dimensions": "גובה 65 מ״מ · פתח לכוס בקוטר 53 מ״מ",
+    "included": [
+      "גוף מתקן הנר המודפס"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/004-gray-480.webp",
+        "large": "/assets/004-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/004-white-480.webp",
+        "large": "/assets/004-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/004-black-480.webp",
+        "large": "/assets/004-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/004-cream-480.webp",
+        "large": "/assets/004-cream-1200.webp"
+      }
+    },
+    "price": null,
+    "published": false,
+    "candleNote": true,
+    "baseOnly": true,
+    "coverColor": "cream",
+    "occasion": [
+      "gift"
+    ]
+  },
+  {
+    "id": "006",
+    "name": "מגש אליפסה",
+    "fullName": "מגש אליפסה",
+    "category": "tray",
+    "style": "חלק ונקי",
+    "description": "מגש אליפטי קומפקטי עם דפנות מעוגלות, שמחבר את פריטי הסט לתצוגה אחת.",
+    "dimensions": "250 × 205 מ״מ · גובה 25 מ״מ",
+    "included": [
+      "מגש אליפטי"
+    ],
+    "images": {
+      "gray": {
+        "small": "/assets/006-gray-480.webp",
+        "large": "/assets/006-gray-1200.webp"
+      },
+      "white": {
+        "small": "/assets/006-white-480.webp",
+        "large": "/assets/006-white-1200.webp"
+      },
+      "black": {
+        "small": "/assets/006-black-480.webp",
+        "large": "/assets/006-black-1200.webp"
+      },
+      "cream": {
+        "small": "/assets/006-cream-480.webp",
+        "large": "/assets/006-cream-1200.webp"
+      },
+      "marble-white": {
+        "small": "/assets/marble/white-006-480.webp",
+        "large": "/assets/marble/white-006-1200.webp"
+      },
+      "marble-granite": {
+        "small": "/assets/marble/granite-006-480.webp",
+        "large": "/assets/marble/granite-006-1200.webp"
+      }
+    },
+    "price": null,
+    "published": true,
+    "candleNote": false,
+    "baseOnly": false,
+    "coverColor": "cream",
+    "occasion": [
+      "gift"
+    ]
+  }
+]

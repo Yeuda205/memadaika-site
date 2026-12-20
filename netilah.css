@@ -1,0 +1,22 @@
+.netilah-intro{margin-block:18px 0;padding-block:34px;border-block:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:30px}
+.netilah-intro .eyebrow{margin-bottom:10px}
+.netilah-intro h2{font-size:clamp(30px,3vw,43px);margin-bottom:12px}
+.netilah-intro p:last-child{max-width:700px;font-size:17px;line-height:1.7;color:var(--muted)}
+.netilah-intro .button{flex-shrink:0}
+.product-views{display:flex;gap:12px;margin-top:12px}
+.product-views button{display:flex;align-items:center;gap:10px;min-height:68px;padding:5px 12px 5px 5px;border:1px solid var(--line);background:transparent;font-size:15px;color:var(--muted)}
+.product-views button[aria-pressed=true]{border-color:var(--green);color:var(--green);background:var(--soft)}
+.product-views img{width:58px;height:58px;object-fit:cover}
+@media(max-width:760px){.netilah-intro{flex-direction:column;align-items:flex-start;gap:22px;padding-block:27px;margin-top:8px}.netilah-intro h2{font-size:34px}.netilah-intro .button{width:100%}.product-views button{flex:1;min-width:0;padding-inline:7px;gap:8px;font-size:14px}.product-views img{width:44px;height:44px}}
+
+/* Wave collection entry point shares the site’s typography and palette. */
+.waves-callout{margin-top:1.4rem;border:1px solid var(--line);border-radius:1rem;background:var(--soft);padding:clamp(1rem,3vw,1.65rem);display:flex;align-items:center;justify-content:space-between;gap:1rem 1.5rem;flex-wrap:wrap}
+.waves-callout h3{font-size:clamp(1.45rem,4vw,2rem);margin:.08rem 0;line-height:1.22}
+.waves-callout p:not(.eyebrow){margin:.32rem 0 0;color:var(--ink)}
+.waves-callout .button{min-height:44px;flex:0 0 auto}
+
+.waves-callout-image{display:block;inline-size:5.5rem;block-size:5.5rem;object-fit:cover;border-radius:.7rem;flex:none}
+.waves-callout-copy{flex:1 1 11rem;min-width:0}
+@media(max-width:33rem){.waves-callout .button{inline-size:100%;justify-content:center}.waves-callout-image{inline-size:4.5rem;block-size:4.5rem}}
+
+.wave-inscription{font-size:1.06rem;line-height:1.55;color:var(--ink);margin:.4rem 0 .8rem}.wave-inscription strong{font-weight:700}

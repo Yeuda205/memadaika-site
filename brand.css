@@ -1,0 +1,16 @@
+/* Official Memadaika artwork: gold arches and candle, Hebrew and Latin lockup. */
+:root{--paper:#f8f3eb;--ink:#382711;--muted:#6b6050;--green:#503a20;--line:#e2d9cb;--soft:#f0e8dc;--bronze:#856020}
+.site-header{height:132px;gap:24px;padding-block:7px}
+.brand{min-width:0;flex:0 0 auto;display:block;line-height:0}
+.brand-logo{width:176px;height:auto;aspect-ratio:3/2;object-fit:contain}
+.button-dark:hover{background:#382711}
+.color-option input:checked+.color-label{background:#f0e8dc}
+.personal-help{background:#f0e8dc}
+.footer-identity{max-width:330px;text-align:center}
+.footer-brand{display:block;line-height:0}
+.footer-logo{width:300px;height:auto;aspect-ratio:3/2;object-fit:contain}
+.site-footer .brand-tagline{font-size:17px;color:var(--ink);margin-top:12px}
+.footer-contact{align-self:center}
+@media(min-width:761px) and (max-width:1100px){.site-header{padding-inline:28px;gap:18px}.site-header nav{gap:20px;font-size:16px}.brand-logo{width:156px}.header-contact{padding-inline:13px}}
+@media(max-width:760px){.site-header{height:116px;flex-wrap:nowrap;padding-block:7px;gap:14px}.brand-logo{width:150px}.footer-logo{width:260px}.site-footer .brand-tagline{font-size:16px}.footer-identity{max-width:100%}}
+@media(max-width:360px){.site-header{padding-inline:17px;gap:10px}.brand-logo{width:138px}.header-contact{padding-inline:10px}}

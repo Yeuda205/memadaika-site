@@ -1,0 +1,38 @@
+.house-home-visual{background:#eee5d8;color:#3f2c1e;min-width:0;margin:0}
+.house-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;min-width:0}
+.house-pair img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.house-home-visual .house-pair{height:100%;align-content:center;background:#eee5d8}
+.house-home-visual figcaption{font-size:14px;gap:8px;flex-wrap:wrap}
+.house-home-actions{flex-wrap:wrap!important}
+.house-home-actions .button{padding-inline:clamp(11px,1.5vw,25px)!important}
+.house-main{margin-inline:auto;max-width:1160px;padding:36px clamp(16px,4.4vw,55px) 50px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:18px clamp(23px,5vw,70px)}
+.house-page-heading{grid-column:1;grid-row:1;align-self:end}
+.house-page-heading .eyebrow{margin:0 0 7px}
+.house-page-heading h1{font:600 clamp(36px,5vw,64px)/1.1 var(--serif);margin:0 0 10px}
+.house-page-heading p:last-child{font-size:1.05rem;line-height:1.6;margin:0;color:#514334}
+.house-page-visual{grid-column:2;grid-row:1/span 2;align-self:start}
+.house-page-visual figure{margin:0;min-width:0;background:#f1e8db}
+.house-page-visual figcaption{padding:7px 6px;text-align:center;font-size:15px}
+.house-order{grid-row:2;grid-column:1;min-width:0}
+.house-order h2{font-size:1.25rem;margin:1px 0 12px}
+.house-facts{margin:0 0 16px;padding-block:2px;border-block:1px solid #c4b39e;font-size:1rem;line-height:1.5}
+.house-facts div{display:grid;grid-template-columns:5rem minmax(0,1fr);gap:9px;padding-block:8px}
+.house-facts dt{font-weight:700}.house-facts dd{margin:0}
+.house-order fieldset{border:0;margin:0 0 14px;padding:0;min-inline-size:0}.house-order legend,.house-dedication{font-weight:700;margin-bottom:7px}
+.house-colors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.house-colors label{display:flex;justify-content:center;align-items:center;min-width:0;min-height:44px;gap:5px;border:1px solid #b8a689;position:relative;cursor:pointer;font-size:15px}
+.house-colors label:has(:checked){font-weight:700;border-color:#4f3821;background:#ebddc7}
+.house-colors input{opacity:0;position:absolute;inset:0;margin:0;width:100%;height:100%;cursor:pointer}
+.house-colors label:focus-within{outline:2px solid #4f3821;outline-offset:2px}
+.house-colors i{display:block;border:1px solid #8e8173;border-radius:50%;width:13px;height:13px;flex:none}
+.gift-cream{background:#ddc8a9}.gift-gray{background:#a4a2a2}.gift-white{background:#fff}.gift-black{background:#27231f}
+.house-dedication{display:block}.house-dedication span{font-weight:400}
+#gift-dedication{display:block;width:100%;min-height:44px;padding:8px 10px;font:inherit;background:#fffdf8;border:1px solid #b8a689;border-radius:2px}
+.house-note,.house-pickup{margin:7px 0 12px;line-height:1.5;font-size:15px;color:#534333}
+#gift-order-link{min-height:48px;width:100%;justify-content:center}
+.house-order a:not(.button),.house-footer a{text-decoration:underline;text-underline-offset:.2em}
+#gift-share{font:inherit;color:inherit;min-height:44px;background:none;border:0;text-decoration:underline;cursor:pointer}
+.house-footer{display:flex;gap:20px;padding:18px 16px;justify-content:center;border-top:1px solid #c4b39e}
+@media(max-width:760px){.house-page .site-header{height:72px}.house-page .brand-logo{width:104px}.house-page .header-contact{display:inline-flex}.house-main{grid-template-columns:minmax(0,1fr);padding-top:22px;row-gap:14px}.house-page-heading{grid-column:1;grid-row:1}.house-page-visual{grid-column:1;grid-row:2}.house-order{grid-column:1;grid-row:3}.house-home-actions{gap:6px!important}.house-home-actions .button{padding-inline:10px!important;font-size:14px!important}.house-home-visual .house-pair{height:auto}}
+.gift-marble-white{background-color:#eeeae5;background-image:radial-gradient(circle,#6f6760 1px,transparent 1.35px);background-size:7px 7px}
+.gift-marble-granite{background-color:#c8c4bc;background-image:radial-gradient(circle,#776f67 .65px,transparent .95px);background-size:4px 4px}
