@@ -178,3 +178,12 @@
 .category-nav a:hover{border-bottom-color:var(--green,#23402f)}
 .landing-mode .mobile-shop-nav{display:flex}
 @media(max-width:760px){.category-nav{justify-content:flex-start;padding-inline:10px;gap:2px}.category-nav a{padding-inline:10px;font-size:.95rem}}
+
+/* trust bar + story */
+.trust-bar{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;list-style:none;margin:1.1rem 0 0;padding:.8rem 0 0;border-top:1px solid rgba(90,70,50,.18);font-size:.92rem;font-weight:600;color:#5a4632}
+.trust-bar li{display:flex;align-items:center;gap:.35rem}
+.trust-bar li::before{content:"✓";color:#8a6d3b;font-weight:700}
+.our-story{max-width:760px;margin-inline:auto;padding-block:2.5rem}
+.our-story h2{margin:.3rem 0 1rem}
+.our-story p{line-height:1.85;margin:0 0 1rem}
+@media(max-width:760px){.trust-bar{font-size:.86rem;gap:.35rem .8rem}.our-story{padding-block:1.8rem}}

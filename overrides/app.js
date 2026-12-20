@@ -19,7 +19,8 @@ const state={items:[],category:'all',query:'',occasion:'all',selected:null,color
 const finishPairs=[['026','038'],['027','039'],['028','040'],['029','041']];
 const finishById=new Map(finishPairs.flatMap(pair=>pair.map(id=>[id,pair])));
 const finishLabel=i=>i.collection==='waves'?'גלים':'חלקה';
-const orderAction='לקבלת הצעת מחיר בוואטסאפ';
+const orderAction='להזמנה בוואטסאפ';
+const orderActionWithPrice=item=>hasPrice(item)?`להזמנה בוואטסאפ · ${formatPrice(item.priceIls)}`:orderAction;
 function catalogVariants(items){
   const byId=new Map(items.map(i=>[i.id,i])),seen=new Set(),rows=[];
   for(const i of items){
@@ -176,7 +177,7 @@ function refreshOrderLink(){
   $('#order-caption').textContent=note?copy.replace('הדגם והצבע','הדגם, הצבע וההקדשה'):copy;
 }
 function orderCaption(item,ready){
-  if(!ready)return 'בחרו צבע כדי לבקש הצעת מחיר. לא מתחייבים להזמנה.';
+  if(!ready)return 'בחרו צבע כדי להזמין בוואטסאפ. לא מתחייבים להזמנה.';
   return (item.category==='set'?'הצבע יחול על כל פריטי הסט. ':'')+'הדגם והצבע כבר בהודעה. הפנייה לא מחייבת הזמנה.';
 }
 function netalaUse(item){
@@ -211,7 +212,7 @@ function productMarkup(item,color){
     <p class="order-terms"><strong>איסוף עצמי ממושב יושיביה, בתיאום מראש.</strong> זמינות, זמן הכנה, אפשרויות משלוח ועלויות נוספות, אם יש, מתאמים בוואטסאפ לפני אישור ההזמנה. <a href="/order-terms.html">לתנאי ההזמנה</a></p>
     ${relatedHousewarming(item,color)}
     ${item.ledOnly?'<p class="candle-note"><strong>נר LED בלבד.</strong> אין להשתמש בנר עם להבה.</p>':item.candleNote?'<p class="candle-note">יש להשתמש בנר עם להבה רק בדגם שמיועד לכך. אם אינכם בטוחים, השתמשו בנר LED.</p>':''}
-    <div class="product-order" data-ready="${Boolean(color)}"><a class="button button-dark" id="order-link" href="${color?esc(buildWhatsAppUrl(item,color,origin)):'#color-fieldset'}" ${color?'target="_blank" rel="noopener noreferrer"':''}>${waIcon}<span id="order-label">${color?orderAction:'לבחירת צבע'}</span></a><p class="order-caption" id="order-caption">${orderCaption(item,Boolean(color))}</p></div></div></div>`;
+    <div class="product-order" data-ready="${Boolean(color)}"><a class="button button-dark" id="order-link" href="${color?esc(buildWhatsAppUrl(item,color,origin)):'#color-fieldset'}" ${color?'target="_blank" rel="noopener noreferrer"':''}>${waIcon}<span id="order-label">${color?orderActionWithPrice(item):'לבחירת צבע'}</span></a><p class="order-caption" id="order-caption">${orderCaption(item,Boolean(color))}</p></div></div></div>`;
 }
 function selectColor(color){
   if(!state.selected?.images[color])return;
@@ -233,7 +234,7 @@ function selectColor(color){
   $('#product-personal-link').href=personalInquiryUrl(item,color);
   const link=$('#order-link');link.href=buildWhatsAppUrl(item,color,origin);link.target='_blank';link.rel='noopener noreferrer';
   link.closest('.product-order').dataset.ready='true';
-  $('#order-label').textContent=orderAction;
+  $('#order-label').textContent=orderActionWithPrice(item);
   refreshOrderLink();
   history.replaceState(history.state,'',itemUrl(item,color,origin));
 }
