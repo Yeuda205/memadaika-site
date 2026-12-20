@@ -17,6 +17,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
       - name: Mirror live site
         run: |
           mkdir -p /tmp/site/dist
@@ -42,6 +43,8 @@ jobs:
           echo "memadaika.co.il" > CNAME
           ls | head
           grep -o '"priceIls": [0-9]*' catalog.json | head
+      - name: Apply local overrides
+        run: cp -v overrides/index.html overrides/app.js overrides/shopping.css /tmp/site/dist/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
