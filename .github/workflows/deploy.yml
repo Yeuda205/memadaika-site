@@ -19,7 +19,7 @@ jobs:
     steps:
       - name: Download site package
         run: |
-          curl -L "https://drive.google.com/uc?export=download&id=1bRp3UvXLlMMf_Xc0xK5ZPTazq_IUXhkY&confirm=t" -o /tmp/site.zip
+          curl -L "https://drive.usercontent.google.com/download?id=1bRp3UvXLlMMf_Xc0xK5ZPTazq_IUXhkY&export=download&confirm=t" -o /tmp/site.zip
           unzip -q /tmp/site.zip -d /tmp/site
           echo "memadaika.co.il" > /tmp/site/dist/CNAME
           ls /tmp/site/dist | head
