@@ -3,13 +3,13 @@ import {PHONE,COLORS,productColors,CATEGORIES,OCCASIONS,CATEGORY_SINGULAR,filter
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const origin=location.origin;
-const baseTitle=document.title;
+const baseTitle='ממדאיקה | נטלות ומתנות יודאיקה בתלת־ממד';
 const baseDescription=$('meta[name="description"]').content;
 const catalogOrigin='https://memadaika.co.il';
 function searchMetadata(item){
   let canonical=$('link[rel="canonical"]');
   if(!canonical){canonical=document.createElement('link');canonical.rel='canonical';document.head.append(canonical);}
-  canonical.href=item?.id==='SET_NEW_HOME'?catalogOrigin+'/housewarming':item?itemUrl(item,null,catalogOrigin):catalogOrigin+'/';
+  canonical.href=item?.id==='SET_NEW_HOME'?catalogOrigin+'/housewarming':item?catalogOrigin+'/item/'+item.id+'.html':catalogOrigin+'/';
   const ogUrl=$('meta[property="og:url"]');
   if(ogUrl)ogUrl.content=canonical.href;
   $('meta[name="description"]').content=item?item.fullName+'. '+item.description:baseDescription;
