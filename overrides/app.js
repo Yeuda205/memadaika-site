@@ -402,3 +402,19 @@ function initViewer3D(item){
     applyShade3D(state.color||item.coverColor||'cream');
   });
 }
+
+// GA4: whatsapp_click conversion event (fires only if gtag loaded after cookie consent)
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href*="wa.me/"]');
+  if(!a||typeof gtag!=='function'||!window.memadaikaAnalyticsLoaded)return;
+  const itemId=new URLSearchParams(location.search).get('item')||'';
+  const item=state.items.find(i=>i.id===itemId);
+  gtag('event','whatsapp_click',{
+    item_id:itemId,
+    item_name:item?item.fullName:'',
+    price:item&&hasPrice(item)?item.priceIls:undefined,
+    currency:'ILS',
+    page_location:location.href,
+    link_text:a.textContent.trim().slice(0,80)
+  });
+});
