@@ -27,8 +27,7 @@ jobs:
           echo "memadaika.co.il" > /tmp/site/dist/CNAME
           ls /tmp/site/dist | head
       - name: Apply local overrides
-        run: cp -v overrides/index.html overrides/app.js overrides/shopping.css overrides/housewarming.html overrides/sitemap.xml overrides/llms.txt /tmp/site/dist/
-          cp -rv overrides/item /tmp/site/dist/
+        run: cp -rv overrides/index.html overrides/app.js overrides/shopping.css overrides/housewarming.html overrides/sitemap.xml overrides/llms.txt overrides/item /tmp/site/dist/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
