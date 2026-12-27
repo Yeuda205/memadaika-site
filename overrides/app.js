@@ -365,19 +365,55 @@ try{
 const MODEL_BASE='https://raw.githubusercontent.com/Yeuda205/memadaika-site/main/assets-3d/';
 const MODEL3D={"001": "d27907e4", "002": "93fc5099", "003": "1af2c8cb", "005": "561a49ee", "006": "77fae934", "007": "ff018704", "008": "8d21595f", "009": "bf4d8e20", "010": "f7746e68", "011": "1a8aa6db", "012": "6eaa94c1", "013": "a3cfc91b", "014": "1df6a032", "015": "0027ef0c", "016": "a0f38598", "017": "ba710862", "018": "68f473e2", "019": "340085e1", "020": "08ad0dca", "021": "dfeaf86a", "022": "b8131fba", "023": "9f4bb5ce", "024": "8130c580", "025": "51583e4d", "026": "6784983a", "027": "9481960d", "028": "12562fad", "029": "113083d5", "030": "f63ca964", "031": "b9a46360", "032": "a12e1d37", "033": "95dd17e4", "034": "5e527de4", "035": "560955c7", "036": "b7ad6265", "037": "a2ea5b96", "042": "b4b5bf42", "043": "a4589a00", "044": "f4bd57fb", "045-130": "91c777ec", "045-220": "bf312b53", "046": "c021a0a2", "047": "64f2c5e3", "049": "797382e4", "050": "845d3bd9", "051": "77eb0a15", "052": "3e4cd5cc", "053": "3b3bb718", "054": "2ee001f6", "055": "b4e3d86f", "056": "1d519ded", "048": "21391942", "SET_BABA_TODA": "958ca718", "SET_ESHET_CHAYIL": "4d7c3c5b", "SET_FLAME": "442e40a1", "SET_GEO_RACHEL": "539814d6", "SET_ORGANIC_SHABBAT": "9b671295", "SET_RACHEL_CLASSIC": "52917041", "SET_RIBBED_SHABBAT": "8861f64b", "SET_SHABBAT_LIGHT": "a07fdf90", "SET_TODA": "4dfd38fd", "SET_YORAM_TODA": "9ad73aa1"};
 const SHADE3D={cream:{c:[0.863,0.761,0.578,1],r:0.5,e:0.68},white:{c:[0.905,0.905,0.88,1],r:0.5,e:0.64},gray:{c:[0.258,0.27,0.283,1],r:0.52,e:0.82},black:{c:[0.024,0.024,0.027,1],r:0.48,e:1.1},'marble-white':{c:[0.913,0.905,0.871,1],r:0.65,e:0.64,tex:1}};
-let mv3d=null,mvTex=null;
+// Opening camera per product (theta phi radius), computed from each model's
+// real dimensions so the front and its lettering face the customer at once,
+// three-quarter view at product-centre height, filling the square frame
+// without cropping. Without this, model-viewer defaults (0deg 75deg 105%)
+// plus auto-rotate left round products looking like a plain ball/bowl.
+const ORBIT3D={"001":"18deg 73deg 77%","002":"18deg 73deg 77%","003":"18deg 73deg 77%","005":"20deg 80deg 96%","006":"24deg 52deg 108%","007":"18deg 73deg 77%","008":"18deg 73deg 77%","009":"18deg 73deg 75%","010":"18deg 73deg 75%","011":"18deg 73deg 75%","012":"18deg 73deg 75%","013":"18deg 73deg 75%","014":"18deg 73deg 75%","015":"20deg 80deg 96%","016":"20deg 80deg 96%","017":"20deg 80deg 96%","018":"18deg 73deg 77%","019":"18deg 73deg 77%","020":"18deg 73deg 73%","021":"20deg 80deg 96%","022":"24deg 52deg 108%","023":"24deg 52deg 108%","024":"18deg 73deg 75%","025":"18deg 73deg 75%","026":"18deg 73deg 70%","027":"18deg 73deg 70%","028":"18deg 73deg 70%","029":"18deg 73deg 70%","030":"18deg 73deg 75%","031":"18deg 73deg 75%","032":"20deg 80deg 96%","033":"24deg 52deg 108%","034":"24deg 52deg 108%","035":"20deg 80deg 94%","036":"18deg 60deg 76%","037":"18deg 60deg 76%","042":"18deg 73deg 76%","043":"20deg 80deg 89%","044":"24deg 76deg 102%","045-130":"16deg 82deg 108%","045-220":"16deg 82deg 108%","046":"20deg 80deg 89%","047":"20deg 80deg 89%","048":"20deg 80deg 93%","049":"20deg 80deg 89%","050":"20deg 80deg 89%","051":"20deg 80deg 95%","052":"20deg 80deg 95%","053":"20deg 80deg 89%","054":"20deg 80deg 89%","055":"20deg 80deg 89%","056":"20deg 80deg 89%","SET_BABA_TODA":"24deg 76deg 88%","SET_ESHET_CHAYIL":"24deg 76deg 88%","SET_FLAME":"24deg 76deg 88%","SET_GEO_RACHEL":"24deg 76deg 88%","SET_ORGANIC_SHABBAT":"24deg 76deg 83%","SET_RACHEL_CLASSIC":"24deg 76deg 88%","SET_RIBBED_SHABBAT":"24deg 76deg 88%","SET_SHABBAT_LIGHT":"24deg 76deg 88%","SET_TODA":"24deg 76deg 88%","SET_YORAM_TODA":"24deg 76deg 88%"};
+let mv3d=null,mvTex=null,mvLoadToken=0;
 async function fetchB64Blob(url,type){const t=await (await fetch(url)).text();const bin=atob(t.trim());const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return URL.createObjectURL(new Blob([bytes],{type}));}
 
+function ensureViewer3DCss(){
+  if(document.getElementById('viewer3d-css'))return;
+  const s=document.createElement('style');s.id='viewer3d-css';
+  s.textContent=`
+.viewer3d{margin-top:14px}
+.product-photo-area.viewer3d-on #zoom-product{display:none}
+#mv-slot{position:relative;aspect-ratio:1/1;border-radius:16px;overflow:hidden;background:radial-gradient(120% 90% at 50% 30%,#ddd2bd 0%,#c9bda3 55%,#a99a7f 100%)}
+#mv-slot model-viewer{width:100%;height:100%;display:block;--poster-color:transparent}
+.mv-loading{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .35s ease}
+.mv-loading img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mv-loading::after{content:'';position:absolute;inset:0;background:rgba(248,247,243,.45)}
+.mv-loading>*{position:relative;z-index:1}
+.mv-spinner{width:42px;height:42px;border-radius:50%;border:4px solid rgba(128,97,68,.3);border-top-color:#806144;animation:mv-spin .8s linear infinite}
+.mv-loading span{font-size:16px;font-weight:600;color:#242e28;background:rgba(248,247,243,.92);padding:6px 14px;border-radius:999px}
+.mv-loading.done{opacity:0;pointer-events:none}
+@keyframes mv-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.mv-spinner{animation-duration:2s}}
+#toggle-3d{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:52px;margin-top:14px;padding:12px 18px;border:0;border-radius:999px;background:#293e34;color:#f8f7f3;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+#toggle-3d svg{width:22px;height:22px;flex:none}
+#toggle-3d[aria-pressed="true"]{background:#806144}
+.viewer3d-note{margin:10px 0 0;text-align:center;font-size:14px;color:#62665e}`;
+  document.head.appendChild(s);
+}
 function viewer3dMarkup(item){
   if(!MODEL3D[item.id])return '';
-  return `<div class="viewer3d"><button type="button" id="toggle-3d" aria-pressed="false">סובבו בתלת־ממד</button><div id="mv-slot" hidden></div><p class="viewer3d-note" hidden id="mv-note">גררו לסיבוב · צביטה לזום · הגוון משתנה עם בחירת הצבע</p></div>`;
+  return `<div class="viewer3d"><div id="mv-slot" hidden><div class="mv-loading" id="mv-loading"><img alt=""><div class="mv-spinner" aria-hidden="true"></div><span>טוען תלת־ממד…</span></div></div><button type="button" id="toggle-3d" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M4 7.5 12 12l8-4.5M12 12v9" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span id="toggle-3d-label">סובבו בתלת־ממד</span></button><p class="viewer3d-note" hidden id="mv-note">גררו לסיבוב · צביטה לזום · הגוון משתנה עם בחירת הצבע</p></div>`;
+}
+function setViewer3D(on){
+  const btn=document.getElementById('toggle-3d'),slot=document.getElementById('mv-slot'),note=document.getElementById('mv-note');
+  if(!btn||!slot)return;
+  btn.setAttribute('aria-pressed',String(on));
+  document.getElementById('toggle-3d-label').textContent=on?'חזרה לתמונה':'סובבו בתלת־ממד';
+  slot.hidden=!on; if(note)note.hidden=!on;
+  document.querySelector('.product-photo-area')?.classList.toggle('viewer3d-on',on);
 }
 async function applyShade3D(color){
   if(!mv3d||!mv3d.model)return;
-  const sh=SHADE3D[color]; const slot=document.getElementById('mv-slot');
-  if(!sh){ if(slot)slot.hidden=true; const n=document.getElementById('mv-note'); if(n)n.hidden=true; return; }
+  const sh=SHADE3D[color];
+  if(!sh){ if(document.getElementById('toggle-3d')?.getAttribute('aria-pressed')==='true')setViewer3D(false); return; }
   if(sh.e)mv3d.setAttribute('exposure',String(sh.e));
-  if(slot&&document.getElementById('toggle-3d')?.getAttribute('aria-pressed')==='true')slot.hidden=false;
   for(const mat of mv3d.model.materials){
     const pbr=mat.pbrMetallicRoughness;
     if(sh.tex){ if(!mvTex)mvTex={base:await mv3d.createTexture(await fetchB64Blob(MODEL_BASE+'marble-filament.jpg.b64','image/jpeg')),normal:await mv3d.createTexture(await fetchB64Blob(MODEL_BASE+'marble-normal.png.b64','image/png'))};
@@ -388,27 +424,60 @@ async function applyShade3D(color){
 }
 function initViewer3D(item){
   const btn=document.getElementById('toggle-3d'); if(!btn)return;
+  ensureViewer3DCss();
   btn.addEventListener('click',async()=>{
-    const slot=document.getElementById('mv-slot'),note=document.getElementById('mv-note');
-    const on=btn.getAttribute('aria-pressed')==='true';
-    if(on){btn.setAttribute('aria-pressed','false');slot.hidden=true;note.hidden=true;btn.textContent='סובבו בתלת־ממד';return;}
-    btn.setAttribute('aria-pressed','true');btn.textContent='חזרה לתמונה';
-    if(!mv3d){
-      await new Promise((res,rej)=>{const s=document.createElement('script');s.type='module';
-        s.src='https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js';
-        s.onload=res;s.onerror=rej;document.head.appendChild(s);});
-      mv3d=document.createElement('model-viewer');
-      mv3d.setAttribute('camera-controls','');mv3d.setAttribute('auto-rotate','');
-      mv3d.setAttribute('shadow-intensity','1');mv3d.setAttribute('shadow-softness','0.9');mv3d.setAttribute('environment-image','neutral');mv3d.setAttribute('tone-mapping','neutral');
-      mv3d.setAttribute('exposure','0.68');mv3d.style.cssText='width:100%;height:min(70vh,560px);background:radial-gradient(120% 90% at 50% 30%,#e3dccb 0%,#cfc5b0 55%,#b8ad97 100%);border-radius:16px';
-      const img=document.getElementById('product-image'); if(img)mv3d.poster=img.src;
-      mv3d.addEventListener('load',()=>applyShade3D(state.color||item.coverColor||'cream'));
-      mv3d.addEventListener('error',()=>{slot.hidden=true;note.hidden=true;btn.hidden=true;});
-      slot.appendChild(mv3d);
+    const slot=document.getElementById('mv-slot'),note=document.getElementById('mv-note'),loading=document.getElementById('mv-loading');
+    if(btn.getAttribute('aria-pressed')==='true'){mvLoadToken++;setViewer3D(false);return;}
+    const token=++mvLoadToken;
+    // Show the viewer in place of the photo immediately, with the product
+    // photo and a spinner while the model downloads - never an empty box
+    // below the fold.
+    const img=document.getElementById('product-image');
+    if(img&&loading){loading.querySelector('img').src=img.src;loading.classList.remove('done');}
+    setViewer3D(true);
+    slot.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+    try{
+      if(!mv3d){
+        if(!customElements.get('model-viewer')){
+          await new Promise((res,rej)=>{const s=document.createElement('script');s.type='module';
+            s.src='https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js';
+            s.onload=res;s.onerror=rej;document.head.appendChild(s);});
+        }
+        if(token!==mvLoadToken)return;
+        mv3d=document.createElement('model-viewer');
+        mv3d.setAttribute('camera-controls','');
+        mv3d.setAttribute('camera-orbit',ORBIT3D[item.id]||'22deg 78deg 88%');
+        mv3d.setAttribute('min-camera-orbit','auto 35deg 45%');
+        mv3d.setAttribute('max-camera-orbit','auto 95deg 170%');
+        mv3d.setAttribute('touch-action','none');
+        mv3d.setAttribute('orbit-sensitivity','1.35');
+        mv3d.setAttribute('disable-pan','');
+        mv3d.setAttribute('auto-rotate','');
+        mv3d.setAttribute('auto-rotate-delay','3000');
+        mv3d.setAttribute('rotation-per-second','10deg');
+        mv3d.setAttribute('interaction-prompt','none');
+        mv3d.setAttribute('shadow-intensity','1');mv3d.setAttribute('shadow-softness','0.9');
+        mv3d.setAttribute('environment-image','neutral');mv3d.setAttribute('tone-mapping','neutral');
+        mv3d.setAttribute('exposure',(SHADE3D[state.color||item.coverColor||'cream']||SHADE3D.cream).e);
+        mv3d.setAttribute('alt','מודל תלת־ממד של '+item.fullName);
+        if(img)mv3d.poster=img.src;
+        mv3d.addEventListener('load',()=>{applyShade3D(state.color||item.coverColor||'cream');document.getElementById('mv-loading')?.classList.add('done');});
+        mv3d.addEventListener('error',()=>{
+          mv3d=null;setViewer3D(false);
+          const n=document.getElementById('mv-note');
+          if(n){n.textContent='התלת־ממד לא נטען כרגע, אפשר לנסות שוב';n.hidden=false;}
+        });
+      }
+      if(mv3d.parentElement!==slot)slot.insertBefore(mv3d,loading);
+      const src=await fetchB64Blob(MODEL_BASE+item.id+'.glb.b64?v='+MODEL3D[item.id],'model/gltf-binary');
+      if(token!==mvLoadToken)return;
+      mv3d.src=src;
+      applyShade3D(state.color||item.coverColor||'cream');
+    }catch(e){
+      if(token!==mvLoadToken)return;
+      mv3d=null;setViewer3D(false);
+      if(note){note.textContent='התלת־ממד לא נטען כרגע, אפשר לנסות שוב';note.hidden=false;}
     }
-    mv3d.src=await fetchB64Blob(MODEL_BASE+item.id+'.glb.b64?v='+MODEL3D[item.id],'model/gltf-binary');
-    slot.hidden=false;note.hidden=false;
-    applyShade3D(state.color||item.coverColor||'cream');
   });
 }
 
