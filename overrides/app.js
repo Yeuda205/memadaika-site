@@ -348,8 +348,7 @@ function applyApprovedCatalog(items){
 try{
   const response=await fetch('/catalog.json',{cache:'no-cache'});
   if(!response.ok)throw new Error('Catalog unavailable');
-  state.items=applyApprovedCatalog(await response.json());renderFeatured();showRoute();
-  if(location.hash&&!state.selected)requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView());
+  state.items=applyApprovedCatalog(await response.json());renderFeatured();
 }catch(error){
   if(location.hash==='#catalog'||location.search){$('#landing-view').hidden=true;$('#catalog').hidden=false;}
   $('#catalog-error').hidden=false;$('#catalog-count').textContent='';$('#product-grid').setAttribute('aria-busy','false');
@@ -360,7 +359,7 @@ try{
 
 // --- Memadaika 3D viewer (lazy, poster first) ---
 const MODEL_BASE='https://raw.githubusercontent.com/Yeuda205/memadaika-site/main/assets-3d/';
-const MODEL3D={"001": "d27907e4", "002": "93fc5099", "003": "1af2c8cb", "005": "561a49ee", "006": "77fae934", "007": "ff018704", "008": "8d21595f", "009": "bf4d8e20", "010": "f7746e68", "011": "1a8aa6db", "012": "6eaa94c1", "013": "a3cfc91b", "014": "1df6a032", "015": "0027ef0c", "016": "a0f38598", "017": "ba710862", "018": "68f473e2", "019": "340085e1", "020": "08ad0dca", "021": "dfeaf86a", "022": "b8131fba", "023": "9f4bb5ce", "024": "8130c580", "025": "51583e4d", "026": "6784983a", "027": "9481960d", "028": "12562fad", "029": "113083d5", "030": "f63ca964", "031": "b9a46360", "032": "a12e1d37", "033": "95dd17e4", "034": "5e527de4", "035": "560955c7", "036": "b7ad6265", "037": "a2ea5b96", "042": "b4b5bf42", "043": "a4589a00", "044": "f4bd57fb", "045-130": "91c777ec", "045-220": "bf312b53", "046": "c021a0a2", "047": "64f2c5e3", "049": "797382e4", "050": "845d3bd9", "051": "d3ecf70d", "052": "2779c959", "048": "21391942", "SET_BABA_TODA": "45f6cfd6", "SET_ESHET_CHAYIL": "4d7c3c5b", "SET_FLAME": "a22ecfc7", "SET_GEO_RACHEL": "539814d6", "SET_ORGANIC_SHABBAT": "9b671295", "SET_RACHEL_CLASSIC": "e82bb6c4", "SET_RIBBED_SHABBAT": "8861f64b", "SET_SHABBAT_LIGHT": "a07fdf90", "SET_TODA": "4dfd38fd", "SET_YORAM_TODA": "6b66a291"};
+const MODEL3D={"001": "d27907e4", "002": "93fc5099", "003": "1af2c8cb", "005": "561a49ee", "006": "77fae934", "007": "ff018704", "008": "8d21595f", "009": "bf4d8e20", "010": "f7746e68", "011": "1a8aa6db", "012": "6eaa94c1", "013": "a3cfc91b", "014": "1df6a032", "015": "0027ef0c", "016": "a0f38598", "017": "ba710862", "018": "68f473e2", "019": "340085e1", "020": "08ad0dca", "021": "dfeaf86a", "022": "b8131fba", "023": "9f4bb5ce", "024": "8130c580", "025": "51583e4d", "026": "6784983a", "027": "9481960d", "028": "12562fad", "029": "113083d5", "030": "f63ca964", "031": "b9a46360", "032": "a12e1d37", "033": "95dd17e4", "034": "5e527de4", "035": "560955c7", "036": "b7ad6265", "037": "a2ea5b96", "042": "b4b5bf42", "043": "a4589a00", "044": "f4bd57fb", "045-130": "91c777ec", "045-220": "bf312b53", "046": "c021a0a2", "047": "64f2c5e3", "049": "797382e4", "050": "845d3bd9", "051": "d3ecf70d", "052": "2779c959", "048": "21391942", "SET_BABA_TODA": "958ca718", "SET_ESHET_CHAYIL": "4d7c3c5b", "SET_FLAME": "442e40a1", "SET_GEO_RACHEL": "539814d6", "SET_ORGANIC_SHABBAT": "9b671295", "SET_RACHEL_CLASSIC": "52917041", "SET_RIBBED_SHABBAT": "8861f64b", "SET_SHABBAT_LIGHT": "a07fdf90", "SET_TODA": "4dfd38fd", "SET_YORAM_TODA": "9ad73aa1"};
 const SHADE3D={cream:{c:[0.863,0.761,0.578,1],r:0.5,e:0.68},white:{c:[0.905,0.905,0.88,1],r:0.5,e:0.64},gray:{c:[0.258,0.27,0.283,1],r:0.52,e:0.82},black:{c:[0.024,0.024,0.027,1],r:0.48,e:1.1},'marble-white':{c:[0.913,0.905,0.871,1],r:0.65,e:0.64,tex:1}};
 let mv3d=null,mvTex=null;
 async function fetchB64Blob(url,type){const t=await (await fetch(url)).text();const bin=atob(t.trim());const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return URL.createObjectURL(new Blob([bytes],{type}));}
@@ -424,3 +423,7 @@ document.addEventListener('click',e=>{
     link_text:a.textContent.trim().slice(0,80)
   });
 });
+
+// Initial route must run after 3D viewer declarations (MODEL3D/mv3d) above,
+// otherwise product pages throw a TDZ ReferenceError during first render.
+if(state.items.length){showRoute();if(location.hash&&!state.selected)requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView());}
