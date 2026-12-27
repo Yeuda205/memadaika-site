@@ -364,7 +364,10 @@ try{
 // --- Memadaika 3D viewer (lazy, poster first) ---
 const MODEL_BASE='https://raw.githubusercontent.com/Yeuda205/memadaika-site/main/assets-3d/';
 const MODEL3D={"001": "d27907e4", "002": "93fc5099", "003": "1af2c8cb", "005": "561a49ee", "006": "77fae934", "007": "ff018704", "008": "8d21595f", "009": "bf4d8e20", "010": "f7746e68", "011": "1a8aa6db", "012": "6eaa94c1", "013": "a3cfc91b", "014": "1df6a032", "015": "0027ef0c", "016": "a0f38598", "017": "ba710862", "018": "68f473e2", "019": "340085e1", "020": "08ad0dca", "021": "dfeaf86a", "022": "b8131fba", "023": "9f4bb5ce", "024": "8130c580", "025": "51583e4d", "026": "6784983a", "027": "9481960d", "028": "12562fad", "029": "113083d5", "030": "f63ca964", "031": "b9a46360", "032": "a12e1d37", "033": "95dd17e4", "034": "5e527de4", "035": "560955c7", "036": "b7ad6265", "037": "a2ea5b96", "042": "b4b5bf42", "043": "a4589a00", "044": "f4bd57fb", "045-130": "91c777ec", "045-220": "bf312b53", "046": "c021a0a2", "047": "64f2c5e3", "049": "797382e4", "050": "845d3bd9", "051": "77eb0a15", "052": "3e4cd5cc", "053": "3b3bb718", "054": "2ee001f6", "055": "b4e3d86f", "056": "1d519ded", "048": "21391942", "SET_BABA_TODA": "958ca718", "SET_ESHET_CHAYIL": "4d7c3c5b", "SET_FLAME": "442e40a1", "SET_GEO_RACHEL": "539814d6", "SET_ORGANIC_SHABBAT": "9b671295", "SET_RACHEL_CLASSIC": "52917041", "SET_RIBBED_SHABBAT": "8861f64b", "SET_SHABBAT_LIGHT": "a07fdf90", "SET_TODA": "4dfd38fd", "SET_YORAM_TODA": "9ad73aa1"};
-const SHADE3D={cream:{c:[0.863,0.761,0.578,1],r:0.5,e:0.68},white:{c:[0.905,0.905,0.88,1],r:0.5,e:0.64},gray:{c:[0.258,0.27,0.283,1],r:0.52,e:0.82},black:{c:[0.024,0.024,0.027,1],r:0.48,e:1.1},'marble-white':{c:[0.913,0.905,0.871,1],r:0.65,e:0.64,tex:1}};
+const SHADE3D={cream:{c:[0.863,0.761,0.578,1],r:0.42,e:1.02},white:{c:[0.905,0.905,0.88,1],r:0.42,e:0.96},gray:{c:[0.258,0.27,0.283,1],r:0.44,e:1.18},black:{c:[0.024,0.024,0.027,1],r:0.4,e:1.55},'marble-white':{c:[0.913,0.905,0.871,1],r:0.52,e:0.96,tex:1}};
+// Dark studio backdrop per shade: light shades pop on deep green-charcoal,
+// black needs a mid warm taupe so its silhouette and lettering separate.
+const BG3D={cream:'radial-gradient(120% 90% at 50% 28%,#46524a 0%,#2c3630 55%,#1a211d 100%)',white:'radial-gradient(120% 90% at 50% 28%,#46524a 0%,#2c3630 55%,#1a211d 100%)',gray:'radial-gradient(120% 90% at 50% 28%,#4a554d 0%,#303a34 55%,#1d2420 100%)',black:'radial-gradient(120% 90% at 50% 28%,#8a7c66 0%,#6b5f4c 55%,#4c4335 100%)','marble-white':'radial-gradient(120% 90% at 50% 28%,#46524a 0%,#2c3630 55%,#1a211d 100%)'};
 // Opening camera per product (theta phi radius), computed from each model's
 // real dimensions so the front and its lettering face the customer at once,
 // three-quarter view at product-centre height, filling the square frame
@@ -380,7 +383,7 @@ function ensureViewer3DCss(){
   s.textContent=`
 .viewer3d{margin-top:14px}
 .product-photo-area.viewer3d-on #zoom-product{display:none}
-#mv-slot{position:relative;aspect-ratio:1/1;border-radius:16px;overflow:hidden;background:radial-gradient(120% 90% at 50% 30%,#ddd2bd 0%,#c9bda3 55%,#a99a7f 100%)}
+#mv-slot{position:relative;aspect-ratio:1/1;border-radius:16px;overflow:hidden;background:radial-gradient(120% 90% at 50% 28%,#46524a 0%,#2c3630 55%,#1a211d 100%)}
 #mv-slot model-viewer{width:100%;height:100%;display:block;--poster-color:transparent}
 .mv-loading{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .35s ease}
 .mv-loading img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -414,6 +417,7 @@ async function applyShade3D(color){
   const sh=SHADE3D[color];
   if(!sh){ if(document.getElementById('toggle-3d')?.getAttribute('aria-pressed')==='true')setViewer3D(false); return; }
   if(sh.e)mv3d.setAttribute('exposure',String(sh.e));
+  const slotEl=document.getElementById('mv-slot'); if(slotEl&&BG3D[color])slotEl.style.background=BG3D[color];
   for(const mat of mv3d.model.materials){
     const pbr=mat.pbrMetallicRoughness;
     if(sh.tex){ if(!mvTex)mvTex={base:await mv3d.createTexture(await fetchB64Blob(MODEL_BASE+'marble-filament.jpg.b64','image/jpeg')),normal:await mv3d.createTexture(await fetchB64Blob(MODEL_BASE+'marble-normal.png.b64','image/png'))};
@@ -453,11 +457,17 @@ function initViewer3D(item){
         mv3d.setAttribute('orbit-sensitivity','1.35');
         mv3d.setAttribute('disable-pan','');
         mv3d.setAttribute('auto-rotate','');
-        mv3d.setAttribute('auto-rotate-delay','3000');
+        mv3d.setAttribute('auto-rotate-delay','4500');
         mv3d.setAttribute('rotation-per-second','10deg');
         mv3d.setAttribute('interaction-prompt','none');
-        mv3d.setAttribute('shadow-intensity','1');mv3d.setAttribute('shadow-softness','0.9');
-        mv3d.setAttribute('environment-image','neutral');mv3d.setAttribute('tone-mapping','neutral');
+        mv3d.setAttribute('shadow-intensity','1');mv3d.setAttribute('shadow-softness','0.55');
+        mv3d.setAttribute('tone-mapping','neutral');
+        // Directional studio environment (dark room, strong softbox front-left-top,
+        // weak fill right, rim behind): the raking light throws a shadow inside
+        // engraved lettering and a highlight on raised lettering, so single-colour
+        // text stays readable in every shade. Flat 'neutral' washed it out.
+        try{mv3d.setAttribute('environment-image',await fetchB64Blob(MODEL_BASE+'env-studio.jpg.b64','image/jpeg'));}
+        catch(e){mv3d.setAttribute('environment-image','neutral');}
         mv3d.setAttribute('exposure',(SHADE3D[state.color||item.coverColor||'cream']||SHADE3D.cream).e);
         mv3d.setAttribute('alt','מודל תלת־ממד של '+item.fullName);
         if(img)mv3d.poster=img.src;
