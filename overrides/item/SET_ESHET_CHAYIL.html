@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="/netilah.css">
   <link rel="stylesheet" href="/brand.css">
   <script type="module" src="/app.js?v=3d-bright-3"></script>
-  <link rel="stylesheet" href="/shopping.css?v=unslop-v1">
+  <link rel="stylesheet" href="/shopping.css?v=deletion-1">
   <link rel="stylesheet" href="/order-terms.css">
   <link rel="stylesheet" href="/home-gift.css?v=1">
   <meta name="google-site-verification" content="ub66QdBTDbPA-Zj-aKDj8tRpcjdTtzgZrNDuoX7NNVE" />
@@ -49,10 +49,10 @@
   }
 </script>
 <style>
-  .cookie-banner{position:fixed;inset-inline:1rem;bottom:1rem;z-index:60;max-width:34rem;margin-inline:auto;background:#fffaf1;color:#382711;border:1px solid #d7c8b3;border-radius:1rem;box-shadow:0 .75rem 2rem rgba(56,39,17,.18);padding:1rem 1.1rem}
-  .cookie-banner p{margin:0 0 .8rem;line-height:1.55}
+  .cookie-banner[hidden]{display:none}.cookie-banner{position:fixed;inset-inline:0;bottom:0;z-index:60;background:#fffaf1;color:#382711;border-top:1px solid #d7c8b3;padding:.45rem .8rem;font-size:.85rem;display:flex;gap:.8rem;align-items:center;justify-content:center;flex-wrap:wrap}
+  .cookie-banner p{margin:0;line-height:1.35}
   .cookie-banner-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
-  .cookie-banner button{min-height:44px;padding:.55rem 1.1rem;border-radius:999px;border:1px solid #503a20;background:#fffaf1;color:#382711;font:inherit;cursor:pointer}
+  .cookie-banner button{min-height:36px;padding:.3rem .9rem;border-radius:999px;border:1px solid #503a20;background:#fffaf1;color:#382711;font:inherit;cursor:pointer}
   .cookie-banner button.cookie-accept{background:#503a20;color:#fffaf1}
   .cookie-banner a{color:#503a20;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
   .cookie-banner button:focus-visible,.cookie-banner a:focus-visible{outline:2px solid #503a20;outline-offset:3px}
@@ -95,7 +95,6 @@
           <h1 id="hero-title">מתנה <span>עם משמעות.</span></h1>
           <p class="gift-hero-desc">נטלות מעוצבות, סטים לשבת ומתנות יודאיקה. בוחרים גוון, ובדגמים המתאימים מוסיפים הקדשה משלכם.</p>
           <div class="gift-hero-actions"><a class="button button-dark gift-primary" href="#gift-occasions">למציאת מתנה <span aria-hidden="true">↓</span></a></div>
-          <p class="hero-price-note">סט רחל אימנו · קלאסי · <bdi>329 ₪</bdi></p>
         </div>
         <figure class="gift-hero-visual">
           <a href="/?item=SET_RACHEL_CLASSIC" aria-label="סט רחל אימנו · קלאסי">
@@ -104,11 +103,9 @@
           <span class="render-chip">הדמיה</span><figcaption><strong>סט רחל אימנו · קלאסי · 329 ₪</strong><span>קופת צדקה, מתקן נר ולוח סגולה על מגש תואם</span></figcaption>
         </figure>
       </section>
-      <ul class="trust-strip" aria-label="למה ממדאיקה"><li>מיוצר בישראל</li><li>איסוף מיושיביה / משלוח בתיאום</li><li>תשלום ב־<bdi>bit</bdi></li><li>הקדשה אישית</li></ul>
 
       <section class="gift-paths section-shell" id="gift-occasions" aria-labelledby="gift-occasions-title">
         <header class="gift-section-heading">
-          <p class="gift-label">שלוש דרכים להתחיל</p>
           <h2 id="gift-occasions-title">מה מחפשים היום?</h2>
         </header>
         <div class="gift-path-grid">
@@ -141,7 +138,6 @@
           <figcaption class="render-label">הדמיית אווירה</figcaption>
         </figure>
         <div class="home-story-copy">
-          <p class="eyebrow">אפשר להוסיף הקדשה</p>
           <h2 id="home-story-title">מוסיפים משהו משלכם</h2>
           <p>בדגמים שמתאימים לכך אפשר להוסיף שם משפחה או הקדשה. בוחרים דגם וגוון, וכותבים לנו מה תרצו שיהיה כתוב.</p>
           <a class="button wa-button gift-personal-link" href="https://wa.me/972534303573?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%9E%D7%9E%D7%93%D7%90%D7%99%D7%A7%D7%94%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%99%D7%A6%D7%95%D7%A8%20%D7%9E%D7%95%D7%A6%D7%A8%20%D7%91%D7%94%D7%AA%D7%90%D7%9E%D7%94%20%D7%90%D7%99%D7%A9%D7%99%D7%AA.%20%D7%94%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%A9%D7%9C%D7%99%3A" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m4 20 1.2-4.1a8.3 8.3 0 1 1 3 3L4 20Z" stroke="currentColor" stroke-width="1.5"/><path d="M8.7 7.4c-.4.1-.8.9-.7 1.6.3 2.2 2.9 4.9 5.2 5.6.9.3 2-.1 2.2-.7l.2-.8-2-1-.8.8c-1-.4-2.5-1.8-2.9-2.8l.6-.8-.9-1.9h-.9Z" fill="currentColor"/></svg><span>נדבר על ההקדשה בוואטסאפ</span></a>
@@ -240,7 +236,7 @@
   <dialog id="image-dialog" class="image-dialog" aria-label="תמונת מוצר מוגדלת"><button type="button" class="dialog-close" aria-label="סגירת התמונה">×</button><img id="dialog-image" src="/favicon.svg" alt="" loading="lazy" decoding="async"></dialog>
 
   <div class="cookie-banner" id="cookie-banner" role="region" aria-label="בחירת עוגיות" hidden>
-    <p>יש לנו עוגיות. לא מהסוג שאוכלים בשבת, לצערנו — עוגיות מדידה (Google Analytics) שעוזרות לנו להבין אילו דגמים אוהבים ולשפר את האתר. אפשר לאשר, או להמשיך רק עם ההכרחיות.</p>
+    <p>עוגיות מדידה (Google Analytics) עוזרות לנו לשפר את האתר.</p>
     <div class="cookie-banner-actions">
       <button type="button" class="cookie-accept" id="cookie-accept">אישור</button>
       <button type="button" id="cookie-essential">רק הכרחיות</button>
