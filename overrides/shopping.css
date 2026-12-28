@@ -272,3 +272,6 @@
   .site-header{padding-inline:28px}
 }
 .card-image .render-chip{inset-inline-start:auto;inset-inline-end:10px}
+
+/* deletion audit 2026-12-28: badge only for exceptions, card already clickable */
+.card-badge,.card-category,.card-action{display:none!important}
