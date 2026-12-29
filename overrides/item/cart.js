@@ -73,13 +73,27 @@ function sendOrder(){
  window.open('https://wa.me/'+CFG.phone+'?text='+encodeURIComponent(L.join('\n')),'_blank');
 }
 function currentId(){var q=new URLSearchParams(location.search);if(q.get('item'))return q.get('item');var m=location.pathname.match(/\/item\/([^/.]+)\.html/);return m?m[1]:null}
-function productInfo(id){var p=catalog[id];if(p&&p.priceIls)return{name:p.fullName||p.name,price:p.priceIls,img:p.images&&p.images[p.coverColor||'cream']?p.images[p.coverColor||'cream'].small:''};if(FALLBACK[id])return{name:FALLBACK[id][0],price:FALLBACK[id][1],img:''};return null}
+function productInfo(id){var p=catalog[id];if(p&&p.priceIls)return{name:p.fullName||p.name,price:p.priceIls,img:p.images&&p.images[p.coverColor||'cream']?p.images[p.coverColor||'cream'].small:''};if(FALLBACK[id])return{name:FALLBACK[id][0],price:FALLBACK[id][1],img:''};
+ /* catalog.json has no price for many products (e.g. netilot): read price+name from the page itself */
+ var priceEl=document.querySelector('.product-price strong'),m=priceEl?priceEl.textContent.replace(/[^0-9]/g,''):'';
+ var titleEl=document.querySelector('#product-title');
+ var name=titleEl?(titleEl.childNodes[0]?titleEl.childNodes[0].textContent.trim():titleEl.textContent.trim()):(p?(p.fullName||p.name):id);
+ if(m)return{name:name,price:parseInt(m,10),img:''};
+ /* prices for older products live in the page JSON-LD ItemList */
+ try{var scripts=document.querySelectorAll('script[type="application/ld+json"]');
+  for(var i=0;i<scripts.length;i++){var d=JSON.parse(scripts[i].textContent);var list=d.itemListElement||[];
+   for(var j=0;j<list.length;j++){var it=list[j].item||list[j];var url=it.offers&&it.offers.url||it.url||'';
+    if(url.indexOf('item='+id)>=0&&it.offers&&it.offers.price)return{name:it.name||name,price:it.offers.price,img:''}}}}
+ catch(e){}
+ return null}
 function injectAdd(){
  var link=document.querySelector('#order-link');if(!link||document.querySelector('.mmd-add'))return;
  var id=currentId();if(!id)return;var info=productInfo(id);if(!info)return;
  var wrap=document.createElement('div');wrap.className='mmd-add';
  wrap.innerHTML='<span class="mmd-qty"><button type="button" id="mmd-minus" aria-label="הפחתת כמות">−</button><strong id="mmd-qty">1</strong><button type="button" id="mmd-plus" aria-label="הוספת כמות">+</button></span><button type="button" class="mmd-add-btn" id="mmd-add-btn">הוספה לסל · '+money(disc(info.price))+(promoActive()?' <s>'+money(info.price)+'</s>':'')+'</button>';
  link.closest('.product-order').insertBefore(wrap,link);
+ link.style.display='none';
+ var pe=document.querySelector('.product-price strong');if(pe&&!/[0-9]/.test(pe.textContent))pe.textContent=money(info.price);var cap=document.querySelector('#order-caption');if(cap)cap.style.display='none';
  var qty=1;wrap.querySelector('#mmd-plus').onclick=function(){qty=Math.min(99,qty+1);wrap.querySelector('#mmd-qty').textContent=qty};
  wrap.querySelector('#mmd-minus').onclick=function(){qty=Math.max(1,qty-1);wrap.querySelector('#mmd-qty').textContent=qty};
  wrap.querySelector('#mmd-add-btn').onclick=function(){
