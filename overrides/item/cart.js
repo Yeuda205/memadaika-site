@@ -14,10 +14,11 @@ function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'
 function save(){try{localStorage.setItem('mmd-cart',JSON.stringify(cart))}catch(e){}renderBtn()}
 function count(){return cart.reduce(function(s,i){return s+i.qty},0)}
 function totals(method){var list=cart.reduce(function(s,i){return s+i.price*i.qty},0),items=cart.reduce(function(s,i){return s+disc(i.price)*i.qty},0),del=method==='pickup'?0:(items>=CFG.free?0:CFG.fee);return{list:list,items:items,discount:list-items,delivery:del,total:items+del}}
-var btn,overlay,drawer,method='delivery';
-function renderBtn(){if(btn)btn.innerHTML='סל הקניות <b>'+count()+'</b>'}
+var btn,overlay,drawer,catDrawer,method='delivery';
+function renderBtn(){if(btn)btn.innerHTML='<span class="mmd-cart-full">סל הקניות</span><span class="mmd-cart-short">סל</span> <b>'+count()+'</b>'}
 function openDrawer(){renderDrawer();overlay.classList.add('open');drawer.classList.add('open')}
-function closeDrawer(){overlay.classList.remove('open');drawer.classList.remove('open')}
+function closeDrawer(){overlay.classList.remove('open');drawer.classList.remove('open');if(catDrawer)catDrawer.classList.remove('open')}
+function openCat(){overlay.classList.add('open');catDrawer.classList.add('open')}
 function summaryHtml(){var t=totals(method),rem=Math.max(0,CFG.free-t.items);
  return '<div class="mmd-progress"><i style="width:'+Math.min(100,t.items/CFG.free*100)+'%"></i></div>'+
  (rem>0?'<p>עוד '+money(rem)+' אחרי הנחה ומשלוח חינם</p>':'<p><strong>מגיע לכם משלוח חינם</strong></p>')+
@@ -93,10 +94,28 @@ function injectAdd(){
  };
 }
 function init(){
- if(promoActive()){var bar=document.createElement('div');bar.className='mmd-promo';bar.textContent='10% הנחה על כל האתר עד '+CFG.promoLabel+' · משלוח '+money(CFG.fee)+' · משלוח חינם מעל '+money(CFG.free)+' אחרי הנחה';document.body.insertBefore(bar,document.body.firstChild)}
- btn=document.createElement('button');btn.className='mmd-cart-btn';btn.onclick=openDrawer;document.body.appendChild(btn);renderBtn();
+ var header=document.querySelector('.site-header');
+ if(promoActive()){var bar=document.createElement('div');bar.className='mmd-promo';bar.textContent='10% הנחה על כל האתר עד '+CFG.promoLabel+' · משלוח '+money(CFG.fee)+' · משלוח חינם מעל '+money(CFG.free)+' אחרי הנחה';if(header)document.body.insertBefore(bar,header);else document.body.insertBefore(bar,document.body.firstChild)}
+ btn=document.createElement('button');btn.type='button';btn.className='mmd-cart-btn';btn.setAttribute('aria-label','פתיחת סל הקניות');btn.onclick=openDrawer;renderBtn();
  overlay=document.createElement('div');overlay.className='mmd-overlay';overlay.onclick=closeDrawer;document.body.appendChild(overlay);
  drawer=document.createElement('aside');drawer.className='mmd-drawer';drawer.setAttribute('aria-label','סל הקניות');document.body.appendChild(drawer);
+ catDrawer=document.createElement('aside');catDrawer.className='mmd-cat-drawer';catDrawer.setAttribute('aria-label','קטגוריות');
+ catDrawer.innerHTML='<button type="button" class="mmd-close" aria-label="סגירת קטגוריות">×</button><h2>קטגוריות</h2>';
+ catDrawer.querySelector('.mmd-close').onclick=closeDrawer;
+ document.body.appendChild(catDrawer);
+ if(header){
+  header.classList.add('mmd-header');
+  var menuBtn=document.createElement('button');menuBtn.type='button';menuBtn.className='mmd-menu-btn';menuBtn.setAttribute('aria-label','פתיחת קטגוריות');
+  menuBtn.innerHTML='<span class="mmd-burger" aria-hidden="true"><i></i><i></i><i></i></span><span class="mmd-menu-label">קטגוריות</span>';
+  menuBtn.onclick=openCat;
+  header.insertBefore(menuBtn,header.firstChild);
+  var nav=header.querySelector('.main-nav')||header.querySelector('nav');
+  if(nav){nav.classList.add('mmd-cat-nav');catDrawer.appendChild(nav);nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeDrawer)})}
+  var actions=document.createElement('div');actions.className='mmd-header-actions';
+  var phone=document.createElement('a');phone.className='mmd-phone-btn';phone.href='tel:+972534303573';phone.setAttribute('aria-label','חיוג לממדאיקה 053-430-3573');
+  phone.innerHTML='<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4.5-2 1.7a12.5 12.5 0 0 0 5.2 5.2l1.7-2 4.5 1.5v3c0 .8-.7 1.5-1.5 1.4C10.7 18.2 5.8 13.3 5.2 5c-.1-.8.6-1.5 1.4-1.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+  actions.appendChild(phone);actions.appendChild(btn);header.appendChild(actions);
+ }else{document.body.appendChild(btn)}
  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDrawer()});
  fetch('/catalog.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(items){items.forEach(function(p){catalog[p.id]=p});injectAdd()}).catch(function(){injectAdd()});
  new MutationObserver(function(){injectAdd()}).observe(document.body,{childList:true,subtree:true});
