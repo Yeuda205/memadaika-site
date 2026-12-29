@@ -117,8 +117,8 @@ function init(){
   actions.appendChild(phone);actions.appendChild(btn);header.appendChild(actions);
  }else{document.body.appendChild(btn)}
  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDrawer()});
- fetch('/catalog.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(items){items.forEach(function(p){catalog[p.id]=p});injectAdd()}).catch(function(){injectAdd()});
- new MutationObserver(function(){injectAdd()}).observe(document.body,{childList:true,subtree:true});
+ fetch('/catalog.json').then(function(r){return r.json()}).then(function(items){items.forEach(function(p){catalog[p.id]=p});injectAdd()}).catch(function(){injectAdd()});
+ if(currentId()){var tries=0;var iv=setInterval(function(){injectAdd();if(document.querySelector('.mmd-add')||++tries>20)clearInterval(iv)},400)}
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
