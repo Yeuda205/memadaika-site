@@ -2,7 +2,7 @@
    10% הנחה על כל האתר עד 23.2.2027 כולל, משלוח ₪40, חינם מעל ₪299 אחרי הנחה. */
 (function(){
 'use strict';
-var CFG={fee:40,free:299,promo:10,promoEnd:'2027-02-23',promoLabel:'23.2.2027',phone:'972534303573'};
+var CFG={fee:40,free:299,promo:10,promoEnd:'2027-02-23',promoLabel:'23.2.2027',phone:'972534303573',orderEndpoint:''};
 var COLORS={gray:'אפור',white:'לבן',black:'שחור',cream:'שמנת','marble-white':'שיש לבן מנוקד','marble-granite':'גרניט בהיר'};
 var FALLBACK={'043':['חמסת ברכת העסק',169],'044':['אור שלישי',269],'045-130':['בית מזוזה וכתבתם · 13 ס״מ',99],'045-220':['בית מזוזה וכתבתם · 22 ס״מ',149],'046':['ברכת העסק - האש שלי',169],'047':['ברכת העסק - לוגו העסק שלכם',169],'048':['אשר יצר',219],'049':['חמסת ברכת הבית',169],'050':['ברכת הבית - האש שלי',169],'051':['מזמור לתודה · קשתות',169],'052':['אשר יצר · קשתות',149],'053':['ברכת הבית - בבא סאלי',169],'054':['ברכת הבית - הרב יורם אברג׳ל',169],'055':['ברכת העסק - בבא סאלי',169],'056':['ברכת העסק - הרב יורם אברג׳ל',169]};
 var catalog={},cart=[];
@@ -70,8 +70,19 @@ function sendOrder(){
  if(val('notes'))L.push('','הערות להזמנה: '+val('notes'));
  L.push('','ידוע לי שההזמנה אינה מחייבת עד אישור סופי בוואטסאפ, והתשלום ב־bit אחרי האישור.','אשמח לאישור ההזמנה וקבלת פרטים לתשלום.','תודה רבה!','מזהה הזמנה: '+id);
  try{gtag('event','whatsapp_click',{value:t.total,currency:'ILS',order_id:id})}catch(e){}
+ recordOrder({id:id,name:name,phone:phone,method:method,city:val('city'),street:val('street'),house:val('house'),apt:val('apt'),courier:val('courier'),notes:val('notes'),items:cart.map(function(i){return{sku:i.sku,name:i.name,shade:i.shade,qty:i.qty,price:disc(i.price),dedication:i.dedication||''}}),list:t.list,discount:t.discount,itemsTotal:t.items,delivery:t.delivery,total:t.total});
  window.open('https://wa.me/'+CFG.phone+'?text='+encodeURIComponent(L.join('\n')),'_blank');
 }
+function recordOrder(o){
+ /* Record in the orders sheet (Apps Script endpoint) before WhatsApp.
+    Until the endpoint is deployed, queue locally so nothing is lost. */
+ try{
+  if(CFG.orderEndpoint){
+   fetch(CFG.orderEndpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(o),keepalive:true}).catch(function(){queueOrder(o)});
+  }else queueOrder(o);
+ }catch(e){queueOrder(o)}
+}
+function queueOrder(o){try{var q=JSON.parse(localStorage.getItem('mmd-orders-queue')||'[]');q.push(o);localStorage.setItem('mmd-orders-queue',JSON.stringify(q))}catch(e){}}
 function currentId(){var q=new URLSearchParams(location.search);if(q.get('item'))return q.get('item');var m=location.pathname.match(/\/item\/([^/.]+)\.html/);return m?m[1]:null}
 function productInfo(id){var p=catalog[id];if(p&&p.priceIls)return{name:p.fullName||p.name,price:p.priceIls,img:p.images&&p.images[p.coverColor||'cream']?p.images[p.coverColor||'cream'].small:''};if(FALLBACK[id])return{name:FALLBACK[id][0],price:FALLBACK[id][1],img:''};
  /* catalog.json has no price for many products (e.g. netilot): read price+name from the page itself */
