@@ -71,3 +71,22 @@
 
 .mmd-cart-short{display:none}
 @media(max-width:760px){.mmd-cart-full{display:none}.mmd-cart-short{display:inline}.mmd-header .mmd-cart-btn{min-width:92px;justify-content:center}}
+
+/* color-top-1: price + shade selector right under title, like Heichal */
+.product-heading .product-price{margin:14px 0 4px}
+.product-heading .color-fieldset{margin-top:10px}
+.product-heading .color-fieldset legend{font-size:16px;font-weight:700;margin-bottom:8px}
+.product-heading .color-options{display:flex;flex-wrap:wrap;gap:8px}
+.product-heading .color-option{flex:0 0 auto}
+.product-heading .color-label{min-height:0;padding:6px 8px;gap:4px;font-size:13px;border-radius:12px;min-width:58px}
+.product-heading .color-thumb{width:44px;height:44px;object-fit:cover;border-radius:8px}
+.product-heading .color-label .dot{width:26px;height:26px}
+.product-heading .color-option input:checked+.color-label{padding:5px 7px}
+.product-heading .selection-note{margin-top:6px;min-height:0;font-size:13px}
+@media(max-width:760px){
+ .product-heading .color-options{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+ .product-heading .color-options::-webkit-scrollbar{display:none}
+ .product-heading .color-label{min-width:56px}
+ .product-heading .product-price{margin-top:10px}
+}
+.product-heading .product-price-line{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
