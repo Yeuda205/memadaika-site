@@ -1,5 +1,8 @@
 .mmd-promo{position:sticky;top:0;z-index:60;background:#2e2a24;color:#f8f3eb;text-align:center;padding:8px 12px;font-size:14px}
-.mmd-cart-btn{position:fixed;bottom:18px;inset-inline-start:18px;z-index:70;background:#2e2a24;color:#fff;border:0;border-radius:999px;padding:13px 20px;font:inherit;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;min-height:48px}
+/* כמו באתר הדוגמה: סל קבוע בצד שמאל למעלה, קטגוריות מימין */
+.mmd-cart-btn{position:fixed;top:52px;left:12px;bottom:auto;inset-inline-start:auto;z-index:70;background:#2e2a24;color:#fff;border:0;border-radius:999px;padding:11px 16px;font:inherit;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;min-height:48px}
+.site-header{padding-left:158px!important;box-sizing:border-box}
+.category-nav,.mobile-shop-nav{justify-content:flex-start!important;direction:rtl;box-sizing:border-box}
 .mmd-cart-btn b{background:#c9a86a;color:#2e2a24;border-radius:999px;padding:1px 8px;margin-inline-start:6px}
 .mmd-overlay{position:fixed;inset:0;background:rgba(30,25,18,.55);z-index:80;display:none}
 .mmd-overlay.open{display:block}
@@ -31,4 +34,4 @@
 .mmd-price-note s{color:#8a7d68;font-weight:400}
 .mmd-terms{display:flex!important;gap:8px;align-items:flex-start;font-weight:400!important}
 .mmd-terms input{width:auto!important;min-height:auto;margin-top:4px}
-@media(max-width:600px){.mmd-cart-btn{bottom:14px;inset-inline-start:14px}}
+@media(max-width:760px){.mmd-cart-btn{top:72px;left:10px;padding:10px 13px}.site-header{padding-left:142px!important}}
