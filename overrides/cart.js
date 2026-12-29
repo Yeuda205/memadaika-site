@@ -87,7 +87,7 @@ function productInfo(id){var p=catalog[id];if(p&&p.priceIls)return{name:p.fullNa
  catch(e){}
  return null}
 function injectAdd(){
- var link=document.querySelector('#order-link');if(!link||document.querySelector('.mmd-add'))return;
+ var link=document.querySelector('#order-link');if(!link)return;if(document.querySelector('.mmd-add')){link.style.display='none';var c0=document.querySelector('#order-caption');if(c0)c0.style.display='none';return}
  var id=currentId();if(!id)return;var info=productInfo(id);if(!info)return;
  var wrap=document.createElement('div');wrap.className='mmd-add';
  wrap.innerHTML='<span class="mmd-qty"><button type="button" id="mmd-minus" aria-label="הפחתת כמות">−</button><strong id="mmd-qty">1</strong><button type="button" id="mmd-plus" aria-label="הוספת כמות">+</button></span><button type="button" class="mmd-add-btn" id="mmd-add-btn">הוספה לסל · '+money(disc(info.price))+(promoActive()?' <s>'+money(info.price)+'</s>':'')+'</button>';
@@ -132,7 +132,16 @@ function init(){
  }else{document.body.appendChild(btn)}
  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDrawer()});
  fetch('/catalog.json').then(function(r){return r.json()}).then(function(items){items.forEach(function(p){catalog[p.id]=p});injectAdd()}).catch(function(){injectAdd()});
- if(currentId()){var tries=0;var iv=setInterval(function(){injectAdd();if(document.querySelector('.mmd-add')||++tries>20)clearInterval(iv)},400)}
+ /* Global rule for every product, however the page was reached: the SPA
+    re-renders the product view on catalog->product navigation, so watch for
+    a fresh order link and always replace it with add-to-cart. WhatsApp is
+    checkout-only. Cheap guard: no work while the add button exists. */
+ var pending=false;
+ function scheduleInject(){if(pending)return;pending=true;setTimeout(function(){pending=false;injectAdd()},60)}
+ new MutationObserver(function(){if(document.querySelector('#order-link')&&!document.querySelector('.mmd-add'))scheduleInject()}).observe(document.body,{childList:true,subtree:true});
+ document.addEventListener('click',scheduleInject,true);
+ window.addEventListener('popstate',scheduleInject);
+ scheduleInject();
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
