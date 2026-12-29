@@ -50,7 +50,7 @@ function cardPrice(item,compact=false){
 function productPrice(item){
   if(!hasPrice(item))return '<div class="product-price"><strong>מחיר לפי הצעה בוואטסאפ</strong></div>';
   const offer=bundleComparison(item,state.items);
-  return `<section class="product-price" aria-label="${item.category==='set'?'מחיר הסט':'מחיר הדגם'}"><div class="product-price-line"><span>${item.category==='set'?'מחיר הסט':'מחיר הדגם'}</span><strong><bdi>${formatPrice(item.priceIls)}</bdi></strong>${offer?`<span class="bundle-saving">חוסכים <bdi>${formatPrice(offer.saving)}</bdi></span>`:''}</div>${offer?`<p>אותם הפריטים בקנייה בנפרד: <bdi>${formatPrice(offer.separate)}</bdi></p>`:''}<p>לגוון אחד, ללא משלוח או התאמה אישית.</p></section>`;
+  return `<section class="product-price" aria-label="${item.category==='set'?'מחיר הסט':'מחיר הדגם'}"><div class="product-price-line"><span>${item.category==='set'?'מחיר הסט':'מחיר הדגם'}</span><strong><bdi>${formatPrice(item.priceIls)}</bdi></strong>${offer?`<span class="bundle-saving">חוסכים <bdi>${formatPrice(offer.saving)}</bdi></span>`:''}</div>${offer?`<p>אותם הפריטים בקנייה בנפרד: <bdi>${formatPrice(offer.separate)}</bdi></p>`:''}<p>לגוון אחד וללא התאמה אישית. משלוח 40 ₪, חינם מעל 299 ₪ אחרי הנחה; 10% הנחה על כל האתר עד 23.2.2027 כולל.</p></section>`;
 }
 function card(i,groupName=null){
   const cover=i.images[i.coverColor]?i.coverColor:'cream';
@@ -210,7 +210,7 @@ function productMarkup(item,color){
     <section class="included-items" aria-labelledby="included-title"><h2 id="included-title">${item.category==='set'?`מה כלול בסט? ${item.pieceCount} פריטים`:'מה כלול?'}</h2><ul>${item.included.map(text=>`<li>${esc(text)}</li>`).join('')}</ul></section>${setBreakdown(item,color)}
     ${dedicationMarkup(item)}
     <section class="product-personal" aria-labelledby="product-personal-title"><h2 id="product-personal-title">אפשר להתאים אישית</h2><p>רוצים כיתוב, צבע או עיצוב אחר? ספרו לנו מה תרצו לשנות ונבדוק יחד מה אפשר להכין.</p><a class="personal-link" id="product-personal-link" href="${esc(personalInquiryUrl(item,color))}" target="_blank" rel="noopener noreferrer">לדבר על התאמה בוואטסאפ</a></section>
-    <p class="order-terms"><strong>איסוף עצמי ממושב יושיביה, בתיאום מראש.</strong> זמינות, זמן הכנה, אפשרויות משלוח ועלויות נוספות, אם יש, מתאמים בוואטסאפ לפני אישור ההזמנה. <a href="/order-terms.html">לתנאי ההזמנה</a></p>
+    <p class="order-terms"><strong>איסוף עצמי מיושיביה בתיאום מראש, או משלוח עד הבית 40 ₪ וחינם מעל 299 ₪ אחרי הנחה.</strong> מוסיפים לסל ושולחים בוואטסאפ; אין תשלום באתר, ההזמנה אינה מחייבת עד אישור סופי בוואטסאפ, והתשלום ב־bit אחרי האישור. זמן הכנה ואספקה יאושרו בוואטסאפ לפני האישור הסופי. <a href="/order-terms.html">לתנאי ההזמנה</a></p>
     ${relatedHousewarming(item,color)}
     ${item.ledOnly?'<p class="candle-note"><strong>נר LED בלבד.</strong> אין להשתמש בנר עם להבה.</p>':item.candleNote?'<p class="candle-note">יש להשתמש בנר עם להבה רק בדגם שמיועד לכך. אם אינכם בטוחים, השתמשו בנר LED.</p>':''}
     <div class="product-order" data-ready="${Boolean(color)}"><a class="button button-dark" id="order-link" href="${color?esc(buildWhatsAppUrl(item,color,origin)):'#color-fieldset'}" ${color?'target="_blank" rel="noopener noreferrer"':''}>${waIcon}<span id="order-label">${color?orderActionWithPrice(item):(hasPrice(item)?`לבחירת צבע · ${formatPrice(item.priceIls)}`:'לבחירת צבע')}</span></a><p class="order-caption" id="order-caption">${orderCaption(item,Boolean(color))}</p></div></div></div>`;
