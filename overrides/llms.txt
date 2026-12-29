@@ -7,7 +7,7 @@
 ## עמודים מרכזיים
 
 - [בית וקטלוג](https://memadaika.co.il/): כל המוצרים, מחירים ובחירת גוון.
-- [איך מזמינים](https://memadaika.co.il/order-terms.html): הצעת מחיר, התאמה אישית, משלוח או איסוף, שינוי וביטול.
+- [איך מזמינים](https://memadaika.co.il/item/order-terms.html): הצעת מחיר, התאמה אישית, משלוח או איסוף, שינוי וביטול.
 - [מדריך לנטלות](https://memadaika.co.il/netala-guide.html): איך בוחרים נטלה ואיך שומרים עליה.
 - [נטלה מעוצבת](https://memadaika.co.il/item/netala-meutzevet.html): איך בוחרים נטלה מעוצבת כמתנה, מחירים וגוונים.
 - [מתנה לחנוכת בית](https://memadaika.co.il/item/matana-chanukat-bayit.html): רעיונות למתנת חנוכת בית מיודאיקה מעוצבת.
