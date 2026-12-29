@@ -40,7 +40,7 @@ function renderCheckout(){
  '<label>אופן קבלה</label><div class="mmd-methods"><button type="button" id="mmd-delivery" aria-pressed="'+(method==='delivery')+'">משלוח עד הבית · '+money(CFG.fee)+'<br><small>חינם מעל '+money(CFG.free)+' אחרי הנחה</small></button><button type="button" id="mmd-pickup" aria-pressed="'+(method==='pickup')+'">איסוף עצמי<br><small>מיושיביה, בתיאום</small></button></div>'+
  '<div id="mmd-address" '+(method==='pickup'?'hidden':'')+'>'+field('city','עיר *','autocomplete="address-level2"')+field('street','רחוב *','autocomplete="street-address"')+field('house','מספר בית *')+field('apt','דירה')+field('courier','הערות לשליח')+'</div>'+
  '<label for="mmd-notes">הערות להזמנה</label><textarea id="mmd-notes" rows="2"></textarea>'+
- '<label class="mmd-terms"><input type="checkbox" id="mmd-terms"><span>אני מאשר/ת את <a href="/item/order-terms.html" target="_blank">תנאי ההזמנה</a>. ההזמנה אינה מחייבת עד אישור סופי בוואטסאפ, והתשלום ב־bit אחרי האישור. אין תשלום באתר.</span></label>'+
+ '<label class="mmd-terms"><input type="checkbox" id="mmd-terms"><span>אני מאשר/ת את <a href="/item/order-terms.html" target="_blank">תנאי ההזמנה</a>. ההזמנה אינה מחייבת עד אישור סופי בוואטסאפ, והתשלום ב־bit אחרי האישור. אין תשלום באתר. זמן הכנה עד 5 ימים מהאישור הסופי.</span></label>'+
  '<div id="mmd-sum">'+summaryHtml()+'</div><p class="mmd-error" id="mmd-err" role="alert"></p>'+
  '<button class="mmd-wa" id="mmd-send">שליחת הזמנה בוואטסאפ · '+money(totals(method).total)+'</button><button class="mmd-main-btn" id="mmd-back">חזרה לסל</button>';
  drawer.querySelector('#mmd-close').onclick=closeDrawer;
