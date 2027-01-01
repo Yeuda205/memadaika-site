@@ -84,7 +84,7 @@ function recordOrder(o){
 }
 function queueOrder(o){try{var q=JSON.parse(localStorage.getItem('mmd-orders-queue')||'[]');q.push(o);localStorage.setItem('mmd-orders-queue',JSON.stringify(q))}catch(e){}}
 function currentId(){var q=new URLSearchParams(location.search);if(q.get('item'))return q.get('item');var m=location.pathname.match(/\/item\/([^/.]+)\.html/);return m?m[1]:null}
-function productInfo(id){var p=catalog[id];if(p&&p.priceIls)return{name:p.fullName||p.name,price:p.priceIls,img:p.images&&p.images[p.coverColor||'cream']?p.images[p.coverColor||'cream'].small:''};if(FALLBACK[id])return{name:FALLBACK[id][0],price:FALLBACK[id][1],img:''};
+function productInfo(id){if(id==='030')return{name:'בית נר שבת · מחורץ',price:100,img:''};var p=catalog[id];if(p&&p.priceIls)return{name:p.fullName||p.name,price:p.priceIls,img:p.images&&p.images[p.coverColor||'cream']?p.images[p.coverColor||'cream'].small:''};if(FALLBACK[id])return{name:FALLBACK[id][0],price:FALLBACK[id][1],img:''};
  /* catalog.json has no price for many products (e.g. netilot): read price+name from the page itself */
  var priceEl=document.querySelector('.product-price strong'),m=priceEl?priceEl.textContent.replace(/[^0-9]/g,''):'';
  var titleEl=document.querySelector('#product-title');

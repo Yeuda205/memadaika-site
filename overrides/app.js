@@ -327,6 +327,7 @@ if(!needsCatalogNow)await new Promise(r=>{const go=()=>requestAnimationFrame(()=
 // Prices and new products approved 2026-12-23
 function applyApprovedCatalog(items){
   items=items.filter(i=>i.id!=='SET_NEW_HOME');
+  const p030=items.find(i=>i.id==='030'); if(p030)p030.priceIls=100;
   const or=items.find(i=>i.id==='044'); if(or){or.priceIls=269; or.images={'gray':S('044:gray'),'white':S('044:white'),'black':S('044:black'),'cream':S('044:cream'),'marble-white':S('044:marble-white')};}
   const img=(src)=>Object.fromEntries(COLORS.map(c=>[c.id,{small:src,large:src}]));
   const extra=[
